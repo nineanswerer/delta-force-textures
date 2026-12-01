@@ -1,0 +1,19 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <RootNamespace>DeltaForceExtractor</RootNamespace>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- 参考 https://github.com/FabianFG/CUE4Parse -->
+    <PackageReference Include="CUE4Parse" Version="1.2.0" />
+    <PackageReference Include="CUE4Parse-Conversion" Version="1.2.0" />
+    <PackageReference Include="Newtonsoft.Json" Version="13.0.3" />
+    <PackageReference Include="SkiaSharp" Version="2.88.8" />
+  </ItemGroup>
+
+</Project>

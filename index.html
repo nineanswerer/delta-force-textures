@@ -1,0 +1,834 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>主流游戏贴图实时归档站 · 零密钥公开版 (Modern Web Guidance / Baseline 2024)</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Noto+Sans+SC:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: oklch(0.16 0.012 245);
+      --surface: oklch(0.20 0.014 245);
+      --surface-2: oklch(0.24 0.016 245);
+      --border: oklch(0.32 0.015 245);
+      --ink: oklch(0.96 0.006 245);
+      --ink-2: oklch(0.78 0.012 245);
+      --mute: oklch(0.62 0.014 245);
+      --accent: oklch(0.72 0.14 165);
+      --accent-ink: oklch(0.15 0.03 165);
+      --accent-soft: color-mix(in oklch, var(--accent) 16%, transparent);
+      --radius: 10px;
+      --font-sans: "Inter", "Noto Sans SC", system-ui, sans-serif;
+      --font-mono: "JetBrains Mono", ui-monospace, monospace;
+      scrollbar-color: var(--border) var(--bg);
+    }
+
+    * { box-sizing: border-box; }
+
+    html, body {
+      margin: 0;
+      padding: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: var(--font-sans);
+      font-size: 14px;
+      line-height: 1.5;
+      min-height: 100dvh;
+    }
+
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      background: color-mix(in oklch, var(--bg) 88%, transparent);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border);
+      padding: 12px clamp(16px, 3vw, 32px);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .brand { display: flex; align-items: center; gap: 12px; min-width: 0; }
+    .brand-badge {
+      width: 34px; height: 34px; border-radius: 8px;
+      background: var(--accent-soft);
+      border: 1px solid color-mix(in oklch, var(--accent) 45%, transparent);
+      color: var(--accent);
+      display: grid; place-items: center;
+      font-family: var(--font-mono); font-weight: 700; font-size: 13px; flex-shrink: 0;
+    }
+    .brand-title { font-size: 15px; font-weight: 700; letter-spacing: -0.01em; white-space: nowrap; }
+    .brand-sub { font-family: var(--font-mono); font-size: 12px; color: var(--mute); white-space: nowrap; }
+    .toolbar-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+
+    .btn {
+      appearance: none; border: 1px solid var(--border); background: var(--surface); color: var(--ink);
+      font-family: var(--font-sans); font-size: 13px; font-weight: 500; padding: 7px 12px;
+      border-radius: 8px; cursor: pointer; display: inline-flex; align-items: center; gap: 6px;
+      transition: background-color 140ms ease, border-color 140ms ease; white-space: nowrap;
+    }
+    .btn:hover { background: var(--surface-2); border-color: color-mix(in oklch, var(--ink) 28%, var(--border)); }
+    .btn-accent { background: var(--accent); color: var(--accent-ink); border-color: var(--accent); font-weight: 600; }
+    .btn-accent:hover { background: color-mix(in oklch, var(--accent) 88%, white); }
+    .btn[aria-pressed="true"] { background: var(--accent-soft); border-color: var(--accent); color: var(--accent); }
+    .mono { font-family: var(--font-mono); }
+
+    #btn-source-trigger { anchor-name: --source-anchor; }
+    #btn-queue-trigger { anchor-name: --queue-anchor; }
+    #btn-mwg-trigger { anchor-name: --mwg-anchor; }
+
+    [popover] {
+      margin: 0; border: 1px solid var(--border); background: var(--surface); color: var(--ink);
+      border-radius: 12px; padding: 14px; box-shadow: 0 18px 48px oklch(0 0 0 / 0.45);
+      max-width: min(380px, calc(100vw - 24px));
+      opacity: 0; transform: translateY(-6px);
+      transition: opacity 180ms ease, transform 180ms ease, overlay 180ms allow-discrete, display 180ms allow-discrete;
+    }
+    [popover]:popover-open { opacity: 1; transform: translateY(0); }
+    @starting-style { [popover]:popover-open { opacity: 0; transform: translateY(-6px); } }
+
+    @supports (position-anchor: --source-anchor) {
+      #popover-source { position-anchor: --source-anchor; top: calc(anchor(bottom) + 8px); right: anchor(right); left: auto; }
+      #popover-queue { position-anchor: --queue-anchor; top: calc(anchor(bottom) + 8px); right: anchor(right); left: auto; }
+      #popover-mwg { position-anchor: --mwg-anchor; top: calc(anchor(bottom) + 8px); right: anchor(right); left: auto; }
+    }
+    @supports not (position-anchor: --source-anchor) { [popover] { inset: 64px 16px auto auto; } }
+
+    .popover-title { font-size: 13px; font-weight: 600; margin: 0 0 10px; color: var(--ink); }
+
+    .workspace {
+      display: grid; grid-template-columns: 250px minmax(0, 1fr); gap: 24px;
+      padding: 20px clamp(16px, 3vw, 32px) 48px; align-items: start;
+    }
+    @media (max-width: 860px) { .workspace { grid-template-columns: 1fr; } }
+
+    .sidebar {
+      position: sticky; top: 76px; display: flex; flex-direction: column; gap: 16px;
+      background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 16px;
+    }
+    @media (max-width: 860px) { .sidebar { position: static; } }
+
+    .filter-group-label { font-size: 12px; font-weight: 600; color: var(--mute); margin-bottom: 8px; }
+    .search-input {
+      width: 100%; background: var(--bg); border: 1px solid var(--border); color: var(--ink);
+      border-radius: 8px; padding: 8px 10px; font-family: var(--font-sans); font-size: 13px; outline: none;
+    }
+    .search-input:focus { border-color: var(--accent); }
+
+    .chip-list { display: flex; flex-wrap: wrap; gap: 6px; }
+    .chip {
+      appearance: none; border: 1px solid var(--border); background: var(--bg); color: var(--ink-2);
+      font-family: var(--font-sans); font-size: 12.5px; padding: 5px 10px; border-radius: 999px; cursor: pointer;
+    }
+    .chip[aria-pressed="true"] { background: var(--accent-soft); border-color: var(--accent); color: var(--accent); font-weight: 600; }
+
+    .status-banner {
+      display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between;
+      gap: 12px; margin-bottom: 16px; padding-bottom: 12px; border-bottom: 1px solid var(--border);
+    }
+    .status-meta { font-size: 13px; color: var(--ink-2); }
+
+    .gallery-grid {
+      display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 16px;
+      view-transition-name: gallery;
+    }
+
+    .tex-card {
+      container-type: inline-size; background: var(--surface); border: 1px solid var(--border);
+      border-radius: var(--radius); overflow: hidden; display: flex; flex-direction: column;
+      transition: border-color 150ms ease, transform 150ms ease;
+    }
+    .tex-card:hover { border-color: var(--accent); transform: translateY(-2px); }
+
+    .tex-thumb-btn {
+      appearance: none; border: 0; padding: 0; margin: 0; background: #10141a; cursor: pointer;
+      position: relative; aspect-ratio: 4 / 3; width: 100%; overflow: hidden; display: block;
+    }
+    .tex-thumb-btn canvas, .tex-thumb-btn img { width: 100%; height: 100%; display: block; object-fit: contain; padding: 8px; }
+
+    .badge-row {
+      position: absolute; top: 8px; left: 8px; right: 8px;
+      display: flex; justify-content: space-between; align-items: center; pointer-events: none;
+    }
+    .pill {
+      font-family: var(--font-mono); font-size: 11px; padding: 2px 6px; border-radius: 5px;
+      background: oklch(0.12 0.01 245 / 0.85); color: var(--ink); border: 1px solid oklch(1 0 0 / 0.14);
+    }
+    .pill-new { background: var(--accent); color: var(--accent-ink); border-color: var(--accent); font-weight: 700; }
+
+    .tex-body { padding: 12px; display: flex; flex-direction: column; gap: 6px; flex: 1; }
+    .tex-name { font-size: 13.5px; font-weight: 600; color: var(--ink); margin: 0; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    .tex-path { font-family: var(--font-mono); font-size: 11.5px; color: var(--mute); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    .tex-footer {
+      margin-top: auto; padding-top: 8px; border-top: 1px solid color-mix(in oklch, var(--border) 60%, transparent);
+      display: flex; align-items: center; justify-content: space-between; gap: 8px;
+    }
+    @container (max-width: 210px) { .tex-footer { flex-direction: column; align-items: stretch; } }
+
+    dialog#inspector-dialog {
+      margin: auto; width: min(980px, calc(100vw - 24px)); max-height: calc(100dvh - 32px); padding: 0;
+      border: 1px solid var(--border); border-radius: 14px; background: var(--surface); color: var(--ink);
+      box-shadow: 0 28px 80px oklch(0 0 0 / 0.65); overflow: hidden;
+      opacity: 0; transform: scale(0.97) translateY(8px);
+      transition: opacity 200ms ease, transform 200ms ease, overlay 200ms allow-discrete, display 200ms allow-discrete;
+    }
+    dialog#inspector-dialog[open] { opacity: 1; transform: scale(1) translateY(0); }
+    @starting-style { dialog#inspector-dialog[open] { opacity: 0; transform: scale(0.97) translateY(8px); } }
+    dialog#inspector-dialog::backdrop {
+      background: oklch(0.08 0.01 245 / 0.72); backdrop-filter: blur(4px); opacity: 0;
+      transition: opacity 200ms ease, overlay 200ms allow-discrete, display 200ms allow-discrete;
+    }
+    dialog#inspector-dialog[open]::backdrop { opacity: 1; }
+    @starting-style { dialog#inspector-dialog[open]::backdrop { opacity: 0; } }
+
+    .dialog-shell { display: grid; grid-template-columns: minmax(0, 1.35fr) minmax(260px, 1fr); max-height: calc(100dvh - 32px); }
+    @media (max-width: 780px) { .dialog-shell { grid-template-columns: 1fr; overflow-y: auto; } }
+
+    .inspector-stage { background: #0b0e13; padding: 16px; display: flex; flex-direction: column; gap: 12px; border-right: 1px solid var(--border); }
+    .stage-toolbar { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 8px; }
+    .canvas-viewport {
+      flex: 1; min-height: 280px; max-height: 58dvh; border-radius: 10px; border: 1px solid var(--border);
+      display: grid; place-items: center; overflow: auto; padding: 16px;
+    }
+    .canvas-viewport.bg-checker {
+      background-image: linear-gradient(45deg, #1b2029 25%, transparent 25%), linear-gradient(-45deg, #1b2029 25%, transparent 25%), linear-gradient(45deg, transparent 75%, #1b2029 75%), linear-gradient(-45deg, transparent 75%, #1b2029 75%);
+      background-size: 20px 20px; background-position: 0 0, 0 10px, 10px -10px, -10px 0; background-color: #12161d;
+    }
+    .canvas-viewport.bg-dark { background: #090b0f; }
+    .canvas-viewport.bg-light { background: #e2e8f0; }
+
+    #inspector-canvas { max-width: 100%; height: auto; border-radius: 4px; }
+    .inspector-meta { padding: 18px; display: flex; flex-direction: column; gap: 14px; overflow-y: auto; }
+    .meta-header { display: flex; justify-content: space-between; align-items: flex-start; gap: 12px; }
+    .meta-dl { margin: 0; display: grid; grid-template-columns: auto 1fr; gap: 8px 14px; font-size: 13px; border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); padding: 12px 0; }
+    .meta-dl dt { color: var(--mute); }
+    .meta-dl dd { margin: 0; color: var(--ink); word-break: break-all; }
+
+    .toast {
+      position: fixed; bottom: 20px; left: 50%; transform: translateX(-50%) translateY(16px);
+      background: var(--ink); color: var(--bg); padding: 8px 16px; border-radius: 999px;
+      font-size: 13px; font-weight: 600; opacity: 0; pointer-events: none;
+      transition: opacity 180ms ease, transform 180ms ease; z-index: 99;
+    }
+    .toast.show { opacity: 1; transform: translateX(-50%) translateY(0); }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { transition-duration: 0.01ms !important; animation-duration: 0.01ms !important; }
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <div class="brand-badge">TX</div>
+      <div>
+        <div class="brand-title">主流游戏贴图实时归档站</div>
+        <div class="brand-sub" id="data-source-label">正在同步公开游戏资产索引...</div>
+      </div>
+    </div>
+
+    <div class="toolbar-actions">
+      <button id="btn-refresh-live" class="btn" type="button">刷新实时版本</button>
+      <button id="btn-source-trigger" class="btn" popovertarget="popover-source" type="button">本地 / 自定义源 ▾</button>
+      <button id="btn-queue-trigger" class="btn btn-accent" popovertarget="popover-queue" type="button">导出队列 (<span id="queue-count">0</span>)</button>
+      <button id="btn-mwg-trigger" class="btn" popovertarget="popover-mwg" type="button">MWG 规范</button>
+    </div>
+  </header>
+
+  <div id="popover-source" popover="auto">
+    <div class="popover-title">接入本地解包或自定义清单</div>
+    <div style="display:flex; flex-direction:column; gap:10px; font-size:12.5px; color:var(--ink-2);">
+      <label class="btn" style="justify-content:center; cursor:pointer;">
+        选择本地后端输出目录 (out/)
+        <input id="input-dir-import" type="file" webkitdirectory directory multiple hidden />
+      </label>
+      <label class="btn" style="justify-content:center; cursor:pointer;">
+        导入本地 manifest.json
+        <input id="input-json-import" type="file" accept=".json,application/json" hidden />
+      </label>
+    </div>
+  </div>
+
+  <div id="popover-queue" popover="auto">
+    <div class="popover-title">批量导出队列</div>
+    <div id="queue-items" style="font-size: 13px; color: var(--ink-2); max-height: 220px; overflow-y: auto; margin-bottom: 12px;">
+      尚未勾选任何贴图。
+    </div>
+    <div style="display: flex; gap: 8px; justify-content: flex-end;">
+      <button id="btn-clear-queue" class="btn" type="button">清空</button>
+      <button id="btn-export-manifest" class="btn btn-accent" type="button">导出选中清单 JSON</button>
+    </div>
+  </div>
+
+  <div id="popover-mwg" popover="auto">
+    <div class="popover-title">Modern Web Guidance (Baseline 2024)</div>
+    <ul style="margin: 0; padding-left: 18px; font-size: 12.5px; color: var(--ink-2); line-height: 1.6;">
+      <li><code>&lt;dialog closedby="any"&gt;</code>：原生遮罩点击关闭与 <code>@starting-style</code> 动画</li>
+      <li><code>Popover API + Anchor</code>：声明式菜单与队列浮层定位</li>
+      <li><code>View Transitions API</code>：跨游戏切换平滑过渡</li>
+      <li><code>@container</code>：贴图卡片随列宽自适应排版</li>
+      <li><code>oklch()</code>：广色域高对比度色彩系统</li>
+    </ul>
+  </div>
+
+  <div class="workspace">
+    <aside class="sidebar" aria-label="贴图筛选条件">
+      <div>
+        <div class="filter-group-label">检索名称或资产路径</div>
+        <input id="search-input" class="search-input" type="search" placeholder="如 亚索、狂翼掠空、M4A1..." />
+      </div>
+
+      <div>
+        <div class="filter-group-label">所属游戏</div>
+        <div id="game-chips" class="chip-list"></div>
+      </div>
+
+      <div>
+        <div class="filter-group-label">资产分类</div>
+        <div id="category-chips" class="chip-list"></div>
+      </div>
+
+      <div style="border-top: 1px solid var(--border); padding-top: 12px; font-size: 12px; color: var(--mute);">
+        零密钥模式：打开页面自动拉取 <code>data/manifest.json</code> 或官方公开 API（无畏契约、英雄联盟实时版本）；《三角洲行动》支持本地 <code>out/</code> 目录导入。
+      </div>
+    </aside>
+
+    <section aria-label="贴图结果列表">
+      <div class="status-banner">
+        <div class="status-meta">
+          共匹配 <strong id="result-count">0</strong> 张贴图 · 数据源 <strong id="build-summary">加载中...</strong>
+        </div>
+        <div class="toolbar-actions">
+          <select id="sort-select" class="btn" aria-label="排序方式">
+            <option value="name-asc">名称 A-Z</option>
+            <option value="res-desc">分辨率从高到低</option>
+          </select>
+        </div>
+      </div>
+
+      <div id="gallery-grid" class="gallery-grid"></div>
+    </section>
+  </div>
+
+  <dialog id="inspector-dialog" closedby="any" aria-labelledby="inspector-title">
+    <div class="dialog-shell">
+      <div class="inspector-stage">
+        <div class="stage-toolbar">
+          <div id="pbr-channel-tabs" class="chip-list" role="tablist"></div>
+          <div class="chip-list">
+            <button id="btn-bg-checker" class="chip" type="button" aria-pressed="true">棋盘底</button>
+            <button id="btn-bg-dark" class="chip" type="button" aria-pressed="false">深色</button>
+            <button id="btn-bg-light" class="chip" type="button" aria-pressed="false">浅色</button>
+          </div>
+        </div>
+
+        <div id="canvas-viewport" class="canvas-viewport bg-checker">
+          <canvas id="inspector-canvas" width="512" height="512"></canvas>
+        </div>
+
+        <div class="stage-toolbar" style="font-size: 12px; color: var(--mute);">
+          <span id="inspector-channel-hint" class="mono">Real Asset Preview</span>
+          <div style="display: flex; gap: 6px;">
+            <button id="btn-zoom-1x" class="chip" type="button" aria-pressed="true">1x</button>
+            <button id="btn-zoom-2x" class="chip" type="button" aria-pressed="false">2x</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="inspector-meta">
+        <div class="meta-header">
+          <div>
+            <h2 id="inspector-title" style="margin: 0 0 4px; font-size: 18px;">贴图名称</h2>
+            <div id="inspector-subtitle" style="font-size: 13px; color: var(--ink-2);">游戏 · 分辨率</div>
+          </div>
+          <button id="btn-close-dialog" class="btn" type="button" aria-label="关闭检查器">✕</button>
+        </div>
+
+        <dl class="meta-dl">
+          <dt>游戏</dt><dd id="meta-game"></dd>
+          <dt>资产路径</dt><dd id="meta-path" class="mono"></dd>
+          <dt>格式</dt><dd id="meta-format" class="mono"></dd>
+          <dt>版本</dt><dd id="meta-build" class="mono"></dd>
+        </dl>
+
+        <div style="display: flex; flex-direction: column; gap: 8px; margin-top: auto;">
+          <button id="btn-download-png" class="btn btn-accent" type="button" style="justify-content: center;">
+            下载 PNG
+          </button>
+          <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 8px;">
+            <button id="btn-copy-path" class="btn" type="button" style="justify-content: center;">复制路径</button>
+            <button id="btn-toggle-queue-modal" class="btn" type="button" style="justify-content: center;">加入导出队列</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </dialog>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script>
+    const FALLBACK_SAMPLES = [
+      {
+        id: "df-sample-1",
+        game: "三角洲行动",
+        name: "T_WP_M4A1_BlackHawk_D",
+        zhName: "M4A1 突击步枪 · 示例纹理（需本地解包替换）",
+        category: "武器涂装",
+        resolution: 1024,
+        channel: "Albedo",
+        format: "BC7 (sRGB)",
+        path: "/Game/Weapons/Rifles/M4A1/T_WP_M4A1_BlackHawk_D",
+        build: "v2.4.18",
+        isNew: true,
+        seed: 101
+      }
+    ];
+
+    const state = {
+      textures: [...FALLBACK_SAMPLES],
+      search: "",
+      game: "全部",
+      category: "全部",
+      sort: "name-asc",
+      queue: new Set(),
+      activeTextureId: null,
+      inspectorChannel: "Original",
+      inspectorZoom: 1
+    };
+
+    function runViewTransition(fn) {
+      const reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+      if (!reduced && typeof document.startViewTransition === "function") document.startViewTransition(fn);
+      else fn();
+    }
+
+    function showToast(msg) {
+      const el = document.getElementById("toast");
+      el.textContent = msg;
+      el.classList.add("show");
+      clearTimeout(showToast._t);
+      showToast._t = setTimeout(() => el.classList.remove("show"), 2200);
+    }
+
+    async function loadLivePublicTextures() {
+      document.getElementById("build-summary").textContent = "正在拉取实时公开接口...";
+      try {
+        // 1. 优先尝试同仓 GitHub Actions 生成的 data/manifest.json
+        const localRes = await fetch("data/manifest.json");
+        if (localRes.ok) {
+          const parsed = await localRes.json();
+          if (Array.isArray(parsed.assets) && parsed.assets.length > 0) {
+            state.textures = [...parsed.assets, ...FALLBACK_SAMPLES];
+            document.getElementById("data-source-label").textContent = `已同步 GitHub Actions 清单 · ${parsed.assets.length} 张真实贴图`;
+            document.getElementById("build-summary").textContent = `Valorant ${parsed.sources?.valorant || ""} · LoL ${parsed.sources?.lol || ""}`;
+            syncFilters();
+            renderGallery();
+            return;
+          }
+        }
+      } catch { /* fall through to live CORS APIs */ }
+
+      // 2. 直接在浏览器并发拉取无密钥公开游戏 API（CORS 允许）
+      try {
+        const [dfRes, valVerRes, valSkinsRes, lolVerRes] = await Promise.all([
+          fetch("https://wiki.biligame.com/deltaoperation2024/api.php?action=query&list=allimages&ailimit=80&format=json&origin=*").catch(() => null),
+          fetch("https://valorant-api.com/v1/version"),
+          fetch("https://valorant-api.com/v1/weapons/skins?language=zh-CN"),
+          fetch("https://ddragon.leagueoflegends.com/api/versions.json")
+        ]);
+
+        const liveAssets = [];
+        let dfCount = 0;
+        let valVer = "";
+        let lolVer = "";
+
+        if (dfRes && dfRes.ok) {
+          const dfImgs = (await dfRes.json()).query?.allimages || [];
+          for (const img of dfImgs) {
+            const name = img.name || "";
+            if (!img.url || name.toLowerCase().includes("localcopy")) continue;
+            liveAssets.push({
+              id: `df-live-${dfCount++}`,
+              game: "三角洲行动",
+              name,
+              zhName: name.replace(/\.[^.]+$/, "").replaceAll("_", " "),
+              category: /af_|am_|luna|alexei|wolf|stinger|干员/i.test(name) ? "干员角色" : (/map|地图|大坝|航天/i.test(name) ? "战场地图" : "图鉴资产"),
+              resolution: Math.max(Number(img.width) || 0, Number(img.height) || 0) || 512,
+              channel: "UI Sprite",
+              format: "BWIKI CDN",
+              path: `/DeltaForce/BWIKI/${name}`,
+              build: (img.timestamp || "live").slice(0, 10),
+              isNew: true,
+              imageUrl: img.url
+            });
+          }
+        }
+
+        if (valVerRes.ok && valSkinsRes.ok) {
+          valVer = (await valVerRes.json()).data?.version || "";
+          const skins = (await valSkinsRes.json()).data || [];
+          for (const s of skins.slice(0, 60)) {
+            if (!s.displayIcon) continue;
+            liveAssets.push({
+              id: `val-${s.uuid.slice(0, 8)}`,
+              game: "无畏契约",
+              name: s.uuid,
+              zhName: s.displayName,
+              category: "武器涂装",
+              resolution: 512,
+              channel: "UI Sprite",
+              format: "PNG (Valorant API)",
+              path: `/Valorant/${valVer}/Skins/${s.displayName}`,
+              build: valVer,
+              isNew: true,
+              imageUrl: s.displayIcon
+            });
+          }
+        }
+
+        if (lolVerRes.ok) {
+          lolVer = (await lolVerRes.json())[0] || "";
+          if (lolVer) {
+            const champsRes = await fetch(`https://ddragon.leagueoflegends.com/cdn/${lolVer}/data/zh_CN/champion.json`);
+            if (champsRes.ok) {
+              const champs = Object.entries((await champsRes.json()).data || {}).slice(0, 48);
+              for (const [key, c] of champs) {
+                liveAssets.push({
+                  id: `lol-${key.toLowerCase()}`,
+                  game: "英雄联盟",
+                  name: c.image.full,
+                  zhName: `${c.name} · ${c.title}`,
+                  category: "角色图标",
+                  resolution: 120,
+                  channel: "UI Sprite",
+                  format: "PNG (Data Dragon)",
+                  path: `/LoL/${lolVer}/Champion/${key}`,
+                  build: lolVer,
+                  isNew: true,
+                  imageUrl: `https://ddragon.leagueoflegends.com/cdn/${lolVer}/img/champion/${c.image.full}`
+                });
+              }
+            }
+          }
+        }
+
+        if (liveAssets.length > 0) {
+          state.textures = liveAssets;
+          document.getElementById("data-source-label").textContent = `实时直连公开接口 · ${liveAssets.length} 张真实贴图`;
+          document.getElementById("build-summary").textContent = `三角洲行动(${dfCount}) · 无畏契约 ${valVer} · 英雄联盟 ${lolVer}`;
+          syncFilters();
+          renderGallery();
+          return;
+        }
+      } catch { /* fallback below */ }
+
+      document.getElementById("data-source-label").textContent = "离线示例模式（可导入本地 out/ 目录）";
+      document.getElementById("build-summary").textContent = "离线示例";
+      syncFilters();
+      renderGallery();
+    }
+
+    function getUniqueValues(field) {
+      const vals = Array.from(new Set(state.textures.map((t) => t[field]).filter(Boolean)));
+      return ["全部", ...vals];
+    }
+
+    function renderChips(containerId, items, activeVal, onSelect) {
+      const container = document.getElementById(containerId);
+      container.innerHTML = "";
+      items.forEach((val) => {
+        const btn = document.createElement("button");
+        btn.type = "button";
+        btn.className = "chip";
+        btn.textContent = val;
+        btn.setAttribute("aria-pressed", String(val === activeVal));
+        btn.addEventListener("click", () => runViewTransition(() => onSelect(val)));
+        container.appendChild(btn);
+      });
+    }
+
+    function syncFilters() {
+      renderChips("game-chips", getUniqueValues("game"), state.game, (v) => { state.game = v; syncFilters(); renderGallery(); });
+      renderChips("category-chips", getUniqueValues("category"), state.category, (v) => { state.category = v; syncFilters(); renderGallery(); });
+    }
+
+    function getFilteredTextures() {
+      const q = state.search.trim().toLowerCase();
+      const list = state.textures.filter((t) => {
+        if (state.game !== "全部" && t.game !== state.game) return false;
+        if (state.category !== "全部" && t.category !== state.category) return false;
+        if (q) {
+          const hay = `${t.name} ${t.zhName} ${t.path} ${t.game} ${t.category}`.toLowerCase();
+          if (!hay.includes(q)) return false;
+        }
+        return true;
+      });
+      if (state.sort === "res-desc") list.sort((a, b) => b.resolution - a.resolution);
+      else list.sort((a, b) => (a.zhName || a.name).localeCompare(b.zhName || b.name));
+      return list;
+    }
+
+    function drawFallbackPattern(canvas, item) {
+      const ctx = canvas.getContext("2d");
+      ctx.fillStyle = "#1e293b";
+      ctx.fillRect(0, 0, canvas.width, canvas.height);
+      for (let i = 0; i < 40; i++) {
+        ctx.fillStyle = i % 2 === 0 ? "#0f766e" : "#475569";
+        ctx.globalAlpha = 0.7;
+        ctx.fillRect(((item.seed || 11) * 23 + i * 71) % canvas.width, (i * 43) % canvas.height, 26, 18);
+      }
+      ctx.globalAlpha = 1;
+    }
+
+    function renderGallery() {
+      const items = getFilteredTextures();
+      document.getElementById("result-count").textContent = String(items.length);
+      const grid = document.getElementById("gallery-grid");
+      grid.innerHTML = "";
+
+      if (items.length === 0) {
+        grid.innerHTML = `<div style="grid-column:1/-1; padding:48px 16px; text-align:center; color:var(--mute); border:1px dashed var(--border); border-radius:12px;">没有匹配的贴图资产。</div>`;
+        return;
+      }
+
+      items.forEach((item) => {
+        const card = document.createElement("article");
+        card.className = "tex-card";
+        const inQueue = state.queue.has(item.id);
+        const mediaHtml = item.imageUrl
+          ? `<img src="${item.imageUrl}" alt="${item.zhName}" loading="lazy" decoding="async" />`
+          : `<canvas width="280" height="210"></canvas>`;
+
+        card.innerHTML = `
+          <button class="tex-thumb-btn" type="button" aria-label="预览 ${item.zhName}">
+            ${mediaHtml}
+            <div class="badge-row">
+              <span class="pill">${item.game} · ${item.resolution}px</span>
+              ${item.isNew ? '<span class="pill pill-new">LIVE</span>' : ""}
+            </div>
+          </button>
+          <div class="tex-body">
+            <h3 class="tex-name" title="${item.zhName}">${item.zhName}</h3>
+            <div class="tex-path" title="${item.path}">${item.name}</div>
+            <div class="tex-footer">
+              <span class="mono" style="font-size:11.5px; color:var(--mute);">${item.format}</span>
+              <button class="chip queue-btn" type="button" aria-pressed="${inQueue}">
+                ${inQueue ? "✓ 已选" : "+ 队列"}
+              </button>
+            </div>
+          </div>
+        `;
+
+        if (!item.imageUrl) drawFallbackPattern(card.querySelector("canvas"), item);
+
+        card.querySelector(".tex-thumb-btn").addEventListener("click", () => openInspector(item.id));
+        card.querySelector(".queue-btn").addEventListener("click", () => {
+          if (state.queue.has(item.id)) state.queue.delete(item.id);
+          else state.queue.add(item.id);
+          renderQueue();
+          renderGallery();
+        });
+        grid.appendChild(card);
+      });
+    }
+
+    function renderQueue() {
+      document.getElementById("queue-count").textContent = String(state.queue.size);
+      const box = document.getElementById("queue-items");
+      if (state.queue.size === 0) {
+        box.textContent = "尚未勾选任何贴图。";
+        return;
+      }
+      const items = state.textures.filter((t) => state.queue.has(t.id));
+      box.innerHTML = items.map((t) => `
+        <div style="display:flex; justify-content:space-between; gap:8px; padding:6px 0; border-bottom:1px solid var(--border);">
+          <span style="overflow:hidden; text-overflow:ellipsis; white-space:nowrap;">${t.zhName}</span>
+          <span class="mono" style="color:var(--mute);">${t.game}</span>
+        </div>
+      `).join("");
+    }
+
+    function openInspector(id) {
+      state.activeTextureId = id;
+      state.inspectorChannel = "Original";
+      updateInspectorUI();
+      const dlg = document.getElementById("inspector-dialog");
+      if (typeof dlg.showModal === "function") dlg.showModal();
+      else dlg.setAttribute("open", "");
+    }
+
+    function updateInspectorUI() {
+      const item = state.textures.find((t) => t.id === state.activeTextureId);
+      if (!item) return;
+
+      document.getElementById("inspector-title").textContent = item.zhName;
+      document.getElementById("inspector-subtitle").textContent = `${item.game} · ${item.category} · ${item.resolution}px`;
+      document.getElementById("meta-game").textContent = item.game;
+      document.getElementById("meta-path").textContent = item.path;
+      document.getElementById("meta-format").textContent = item.format;
+      document.getElementById("meta-build").textContent = item.build;
+
+      const inQueue = state.queue.has(item.id);
+      const qBtn = document.getElementById("btn-toggle-queue-modal");
+      qBtn.textContent = inQueue ? "移出导出队列" : "加入导出队列";
+      qBtn.setAttribute("aria-pressed", String(inQueue));
+
+      const tabs = document.getElementById("pbr-channel-tabs");
+      tabs.innerHTML = "";
+      ["Original", "UV Grid"].forEach((ch) => {
+        const b = document.createElement("button");
+        b.type = "button";
+        b.className = "chip";
+        b.textContent = ch;
+        b.setAttribute("aria-pressed", String(ch === state.inspectorChannel));
+        b.addEventListener("click", () => { state.inspectorChannel = ch; updateInspectorUI(); });
+        tabs.appendChild(b);
+      });
+
+      const canvas = document.getElementById("inspector-canvas");
+      const size = state.inspectorZoom === 2 ? 768 : 512;
+      canvas.width = size;
+      canvas.height = size;
+      const ctx = canvas.getContext("2d");
+      ctx.clearRect(0, 0, size, size);
+
+      if (state.inspectorChannel === "UV Grid") {
+        const step = size / 8;
+        for (let y = 0; y < 8; y++) {
+          for (let x = 0; x < 8; x++) {
+            ctx.fillStyle = (x + y) % 2 === 0 ? "#1e293b" : "#e2e8f0";
+            ctx.fillRect(x * step, y * step, step, step);
+          }
+        }
+        return;
+      }
+
+      if (item.imageUrl) {
+        const img = new Image();
+        img.crossOrigin = "anonymous";
+        img.onload = () => {
+          ctx.clearRect(0, 0, size, size);
+          const scale = Math.min(size / img.width, size / img.height);
+          const dw = img.width * scale;
+          const dh = img.height * scale;
+          ctx.drawImage(img, (size - dw) / 2, (size - dh) / 2, dw, dh);
+        };
+        img.src = item.imageUrl;
+      } else {
+        drawFallbackPattern(canvas, item);
+      }
+    }
+
+    document.getElementById("search-input").addEventListener("input", (e) => { state.search = e.target.value; renderGallery(); });
+    document.getElementById("sort-select").addEventListener("change", (e) => { state.sort = e.target.value; runViewTransition(() => renderGallery()); });
+    document.getElementById("btn-refresh-live").addEventListener("click", () => loadLivePublicTextures());
+
+    document.getElementById("btn-close-dialog").addEventListener("click", () => {
+      const dlg = document.getElementById("inspector-dialog");
+      if (typeof dlg.close === "function") dlg.close();
+      else dlg.removeAttribute("open");
+    });
+
+    document.getElementById("btn-toggle-queue-modal").addEventListener("click", () => {
+      if (!state.activeTextureId) return;
+      if (state.queue.has(state.activeTextureId)) state.queue.delete(state.activeTextureId);
+      else state.queue.add(state.activeTextureId);
+      renderQueue();
+      updateInspectorUI();
+      renderGallery();
+    });
+
+    document.getElementById("btn-copy-path").addEventListener("click", async () => {
+      const path = document.getElementById("meta-path").textContent;
+      try { await navigator.clipboard.writeText(path); } catch {
+        const ta = document.createElement("textarea"); ta.value = path; document.body.appendChild(ta); ta.select(); document.execCommand("copy"); ta.remove();
+      }
+      showToast("已复制资产路径");
+    });
+
+    document.getElementById("btn-download-png").addEventListener("click", () => {
+      const item = state.textures.find((t) => t.id === state.activeTextureId);
+      if (!item) return;
+      if (item.imageUrl) {
+        window.open(item.imageUrl, "_blank", "noopener,noreferrer");
+        return;
+      }
+      const a = document.createElement("a");
+      a.download = `${item.name}.png`;
+      a.href = document.getElementById("inspector-canvas").toDataURL("image/png");
+      a.click();
+    });
+
+    document.getElementById("btn-clear-queue").addEventListener("click", () => { state.queue.clear(); renderQueue(); renderGallery(); });
+    document.getElementById("btn-export-manifest").addEventListener("click", () => {
+      if (state.queue.size === 0) { showToast("队列为空"); return; }
+      const selected = state.textures.filter((t) => state.queue.has(t.id));
+      const blob = new Blob([JSON.stringify({ count: selected.length, assets: selected }, null, 2)], { type: "application/json" });
+      const a = document.createElement("a");
+      a.download = "selected-textures.json";
+      a.href = URL.createObjectURL(blob);
+      a.click();
+    });
+
+    document.getElementById("input-json-import").addEventListener("change", async (e) => {
+      const file = e.target.files?.[0];
+      if (!file) return;
+      try {
+        const parsed = JSON.parse(await file.text());
+        const rows = Array.isArray(parsed) ? parsed : (parsed.assets || []);
+        if (rows.length > 0) {
+          state.textures = rows.map((r, i) => ({ game: "三角洲行动", category: "武器涂装", resolution: 2048, format: "BC7", build: "local", ...r, id: r.id || `imp-${i}` }));
+          document.getElementById("popover-source").hidePopover?.();
+          syncFilters();
+          runViewTransition(() => renderGallery());
+          showToast(`已导入 ${rows.length} 条记录`);
+        }
+      } catch { showToast("JSON 格式无效"); }
+      e.target.value = "";
+    });
+
+    document.getElementById("input-dir-import").addEventListener("change", async (e) => {
+      const files = Array.from(e.target.files || []);
+      const fileMap = new Map();
+      let manifestFile = null;
+      for (const f of files) {
+        const parts = (f.webkitRelativePath || f.name).split("/");
+        fileMap.set(parts.length > 1 ? parts.slice(1).join("/") : f.name, f);
+        fileMap.set(f.name, f);
+        if (f.name.toLowerCase() === "manifest.json") manifestFile = f;
+      }
+      if (!manifestFile) { showToast("目录中未找到 manifest.json"); return; }
+      const parsed = JSON.parse(await manifestFile.text());
+      const rows = (parsed.assets || []).map((r, i) => {
+        const fObj = r.file ? (fileMap.get(r.file) || fileMap.get(r.file.split("/").pop())) : null;
+        return { game: "三角洲行动", category: "武器涂装", resolution: 2048, format: "BC7", build: "local", ...r, id: r.id || `dir-${i}`, imageUrl: fObj ? URL.createObjectURL(fObj) : r.imageUrl };
+      });
+      state.textures = rows;
+      document.getElementById("popover-source").hidePopover?.();
+      syncFilters();
+      runViewTransition(() => renderGallery());
+      showToast(`已从目录加载 ${rows.length} 张真实贴图`);
+      e.target.value = "";
+    });
+
+    ["checker", "dark", "light"].forEach((bg) => {
+      document.getElementById(`btn-bg-${bg}`).addEventListener("click", () => {
+        document.getElementById("canvas-viewport").className = `canvas-viewport bg-${bg}`;
+        ["checker", "dark", "light"].forEach((k) => document.getElementById(`btn-bg-${k}`).setAttribute("aria-pressed", String(k === bg)));
+      });
+    });
+
+    document.getElementById("btn-zoom-1x").addEventListener("click", () => { state.inspectorZoom = 1; document.getElementById("btn-zoom-1x").setAttribute("aria-pressed", "true"); document.getElementById("btn-zoom-2x").setAttribute("aria-pressed", "false"); updateInspectorUI(); });
+    document.getElementById("btn-zoom-2x").addEventListener("click", () => { state.inspectorZoom = 2; document.getElementById("btn-zoom-1x").setAttribute("aria-pressed", "false"); document.getElementById("btn-zoom-2x").setAttribute("aria-pressed", "true"); updateInspectorUI(); });
+
+    renderQueue();
+    loadLivePublicTextures();
+  </script>
+</body>
+</html>

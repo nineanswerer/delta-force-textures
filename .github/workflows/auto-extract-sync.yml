@@ -1,0 +1,56 @@
+name: Auto Sync Delta Force Textures (Cloud Runner -> R2)
+
+on:
+  schedule:
+    - cron: "0 */6 * * *"
+  workflow_dispatch:
+    inputs:
+      build_version:
+        description: "手动指定版本号（如 v2.4.18）"
+        required: false
+        default: "latest"
+
+jobs:
+  extract-and-publish:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup .NET 8
+        uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: "8.0.x"
+
+      - name: Install DepotDownloader
+        run: |
+          wget -q https://github.com/SteamRE/DepotDownloader/releases/latest/download/DepotDownloader-linux-x64.zip
+          unzip -q DepotDownloader-linux-x64.zip -d ./bin-depot
+          chmod +x ./bin-depot/DepotDownloader
+
+      - name: Download pak/utoc/ucas from Steam CDN
+        env:
+          STEAM_USER: ${{ secrets.STEAM_USER }}
+          STEAM_PASS: ${{ secrets.STEAM_PASS }}
+        run: |
+          python3 backend/sync_steam.py \
+            --app-id 2507950 \
+            --depot-id 2507951 \
+            --out ./paks \
+            --depot-downloader ./bin-depot/DepotDownloader
+
+      - name: Run CUE4Parse Headless Extractor
+        env:
+          DELTA_FORCE_AES_KEYS: ${{ secrets.DELTA_FORCE_AES_KEYS }}
+        run: |
+          dotnet run --project backend/DeltaForceExtractor.csproj -c Release -- backend/config.sample.json
+
+      - name: Upload textures & manifest.json to Cloudflare R2
+        uses: ryand56/r2-upload-action@v1
+        with:
+          r2-account-id: ${{ secrets.R2_ACCOUNT_ID }}
+          r2-access-key-id: ${{ secrets.R2_ACCESS_KEY_ID }}
+          r2-secret-access-key: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+          r2-bucket: ${{ secrets.R2_BUCKET }}
+          source-dir: "./out"
+          destination-dir: "delta-force"

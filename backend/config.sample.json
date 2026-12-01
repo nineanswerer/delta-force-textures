@@ -1,0 +1,20 @@
+{
+  "PakDirectory": "D:\\Games\\DeltaForce\\DeltaForce\\Content\\Paks",
+  "OutputDirectory": "./out",
+  "BuildVersion": "v2.4.18",
+  "EGameOverride": "GAME_UE4_27",
+  "UsmapPath": "./mappings/DeltaForce.usmap",
+  "PreviousManifestPath": "./out/manifest.prev.json",
+  "AesKeys": [
+    {
+      "Guid": "00000000000000000000000000000000",
+      "Key": "0x0000000000000000000000000000000000000000000000000000000000000000"
+    }
+  ],
+  "IncludePrefixes": [
+    "Weapons/",
+    "Characters/",
+    "UI/"
+  ],
+  "MaxExportCount": 0
+}

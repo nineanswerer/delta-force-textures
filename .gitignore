@@ -1,0 +1,8 @@
+paks/
+out/
+bin/
+obj/
+backend/bin/
+backend/obj/
+backend/config.json
+.DS_Store
