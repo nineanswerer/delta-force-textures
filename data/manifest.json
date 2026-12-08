@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-08T09:20:48.865893+00:00",
+  "generatedAt": "2026-12-08T22:55:03.722049+00:00",
   "sources": {
     "deltaForce": "BWIKI (97 items)",
     "valorant": "13.11.00.6022148",
-    "lol": "16.23.1"
+    "lol": "16.24.1"
   },
   "count": 236,
   "assets": [
@@ -2833,11 +2833,11 @@
       "channel": "UI Sprite",
       "format": "PNG (Data Dragon)",
       "pak": "ddragon.leagueoflegends.com",
-      "path": "/LoL/16.23.1/Champion/Aatrox",
-      "build": "16.23.1",
+      "path": "/LoL/16.24.1/Champion/Aatrox",
+      "build": "16.24.1",
       "isNew": true,
       "hash": "aatrox",
-      "imageUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Aatrox.png"
+      "imageUrl": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Aatrox.png"
     },
     {
       "id": "lol-ahri",
@@ -2849,11 +2849,11 @@
       "channel": "UI Sprite",
       "format": "PNG (Data Dragon)",
       "pak": "ddragon.leagueoflegends.com",
-      "path": "/LoL/16.23.1/Champion/Ahri",
-      "build": "16.23.1",
+      "path": "/LoL/16.24.1/Champion/Ahri",
+      "build": "16.24.1",
       "isNew": true,
       "hash": "ahri",
-      "imageUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Ahri.png"
+      "imageUrl": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Ahri.png"
     },
     {
       "id": "lol-akali",
@@ -2865,11 +2865,11 @@
       "channel": "UI Sprite",
       "format": "PNG (Data Dragon)",
       "pak": "ddragon.leagueoflegends.com",
-      "path": "/LoL/16.23.1/Champion/Akali",
-      "build": "16.23.1",
+      "path": "/LoL/16.24.1/Champion/Akali",
+      "build": "16.24.1",
       "isNew": true,
       "hash": "akali",
-      "imageUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Akali.png"
+      "imageUrl": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Akali.png"
     },
     {
       "id": "lol-akshan",
@@ -2881,11 +2881,11 @@
       "channel": "UI Sprite",
       "format": "PNG (Data Dragon)",
       "pak": "ddragon.leagueoflegends.com",
-      "path": "/LoL/16.23.1/Champion/Akshan",
-      "build": "16.23.1",
+      "path": "/LoL/16.24.1/Champion/Akshan",
+      "build": "16.24.1",
       "isNew": true,
       "hash": "akshan",
-      "imageUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Akshan.png"
+      "imageUrl": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Akshan.png"
     },
     {
       "id": "lol-alistar",
@@ -2897,11 +2897,11 @@
       "channel": "UI Sprite",
       "format": "PNG (Data Dragon)",
       "pak": "ddragon.leagueoflegends.com",
-      "path": "/LoL/16.23.1/Champion/Alistar",
-      "build": "16.23.1",
+      "path": "/LoL/16.24.1/Champion/Alistar",
+      "build": "16.24.1",
       "isNew": true,
       "hash": "alistar",
-      "imageUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Alistar.png"
+      "imageUrl": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Alistar.png"
     },
     {
       "id": "lol-ambessa",
@@ -2913,11 +2913,11 @@
       "channel": "UI Sprite",
       "format": "PNG (Data Dragon)",
       "pak": "ddragon.leagueoflegends.com",
-      "path": "/LoL/16.23.1/Champion/Ambessa",
-      "build": "16.23.1",
+      "path": "/LoL/16.24.1/Champion/Ambessa",
+      "build": "16.24.1",
       "isNew": true,
       "hash": "ambessa",
-      "imageUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Ambessa.png"
+      "imageUrl": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Ambessa.png"
     },
     {
       "id": "lol-amumu",
@@ -2929,11 +2929,11 @@
       "channel": "UI Sprite",
       "format": "PNG (Data Dragon)",
       "pak": "ddragon.leagueoflegends.com",
-      "path": "/LoL/16.23.1/Champion/Amumu",
-      "build": "16.23.1",
+      "path": "/LoL/16.24.1/Champion/Amumu",
+      "build": "16.24.1",
       "isNew": true,
       "hash": "amumu",
-      "imageUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Amumu.png"
+      "imageUrl": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Amumu.png"
     },
     {
       "id": "lol-anivia",
@@ -2945,11 +2945,11 @@
       "channel": "UI Sprite",
       "format": "PNG (Data Dragon)",
       "pak": "ddragon.leagueoflegends.com",
-      "path": "/LoL/16.23.1/Champion/Anivia",
-      "build": "16.23.1",
+      "path": "/LoL/16.24.1/Champion/Anivia",
+      "build": "16.24.1",
       "isNew": true,
       "hash": "anivia",
-      "imageUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Anivia.png"
+      "imageUrl": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Anivia.png"
     },
     {
       "id": "lol-annie",
@@ -2961,11 +2961,11 @@
       "channel": "UI Sprite",
       "format": "PNG (Data Dragon)",
       "pak": "ddragon.leagueoflegends.com",
-      "path": "/LoL/16.23.1/Champion/Annie",
-      "build": "16.23.1",
+      "path": "/LoL/16.24.1/Champion/Annie",
+      "build": "16.24.1",
       "isNew": true,
       "hash": "annie",
-      "imageUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Annie.png"
+      "imageUrl": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Annie.png"
     },
     {
       "id": "lol-aphelios",
@@ -2977,11 +2977,11 @@
       "channel": "UI Sprite",
       "format": "PNG (Data Dragon)",
       "pak": "ddragon.leagueoflegends.com",
-      "path": "/LoL/16.23.1/Champion/Aphelios",
-      "build": "16.23.1",
+      "path": "/LoL/16.24.1/Champion/Aphelios",
+      "build": "16.24.1",
       "isNew": true,
       "hash": "aphelios",
-      "imageUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Aphelios.png"
+      "imageUrl": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Aphelios.png"
     },
     {
       "id": "lol-ashe",
@@ -2993,11 +2993,11 @@
       "channel": "UI Sprite",
       "format": "PNG (Data Dragon)",
       "pak": "ddragon.leagueoflegends.com",
-      "path": "/LoL/16.23.1/Champion/Ashe",
-      "build": "16.23.1",
+      "path": "/LoL/16.24.1/Champion/Ashe",
+      "build": "16.24.1",
       "isNew": true,
       "hash": "ashe",
-      "imageUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Ashe.png"
+      "imageUrl": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Ashe.png"
     },
     {
       "id": "lol-aurelionsol",
@@ -3009,11 +3009,11 @@
       "channel": "UI Sprite",
       "format": "PNG (Data Dragon)",
       "pak": "ddragon.leagueoflegends.com",
-      "path": "/LoL/16.23.1/Champion/AurelionSol",
-      "build": "16.23.1",
+      "path": "/LoL/16.24.1/Champion/AurelionSol",
+      "build": "16.24.1",
       "isNew": true,
       "hash": "aurelionsol",
-      "imageUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/AurelionSol.png"
+      "imageUrl": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/AurelionSol.png"
     },
     {
       "id": "lol-aurora",
@@ -3025,11 +3025,11 @@
       "channel": "UI Sprite",
       "format": "PNG (Data Dragon)",
       "pak": "ddragon.leagueoflegends.com",
-      "path": "/LoL/16.23.1/Champion/Aurora",
-      "build": "16.23.1",
+      "path": "/LoL/16.24.1/Champion/Aurora",
+      "build": "16.24.1",
       "isNew": true,
       "hash": "aurora",
-      "imageUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Aurora.png"
+      "imageUrl": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Aurora.png"
     },
     {
       "id": "lol-azir",
@@ -3041,11 +3041,11 @@
       "channel": "UI Sprite",
       "format": "PNG (Data Dragon)",
       "pak": "ddragon.leagueoflegends.com",
-      "path": "/LoL/16.23.1/Champion/Azir",
-      "build": "16.23.1",
+      "path": "/LoL/16.24.1/Champion/Azir",
+      "build": "16.24.1",
       "isNew": true,
       "hash": "azir",
-      "imageUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Azir.png"
+      "imageUrl": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Azir.png"
     },
     {
       "id": "lol-bard",
@@ -3057,11 +3057,11 @@
       "channel": "UI Sprite",
       "format": "PNG (Data Dragon)",
       "pak": "ddragon.leagueoflegends.com",
-      "path": "/LoL/16.23.1/Champion/Bard",
-      "build": "16.23.1",
+      "path": "/LoL/16.24.1/Champion/Bard",
+      "build": "16.24.1",
       "isNew": true,
       "hash": "bard",
-      "imageUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Bard.png"
+      "imageUrl": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Bard.png"
     },
     {
       "id": "lol-belveth",
@@ -3073,11 +3073,11 @@
       "channel": "UI Sprite",
       "format": "PNG (Data Dragon)",
       "pak": "ddragon.leagueoflegends.com",
-      "path": "/LoL/16.23.1/Champion/Belveth",
-      "build": "16.23.1",
+      "path": "/LoL/16.24.1/Champion/Belveth",
+      "build": "16.24.1",
       "isNew": true,
       "hash": "belveth",
-      "imageUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Belveth.png"
+      "imageUrl": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Belveth.png"
     },
     {
       "id": "lol-blitzcrank",
@@ -3089,11 +3089,11 @@
       "channel": "UI Sprite",
       "format": "PNG (Data Dragon)",
       "pak": "ddragon.leagueoflegends.com",
-      "path": "/LoL/16.23.1/Champion/Blitzcrank",
-      "build": "16.23.1",
+      "path": "/LoL/16.24.1/Champion/Blitzcrank",
+      "build": "16.24.1",
       "isNew": true,
       "hash": "blitzcrank",
-      "imageUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Blitzcrank.png"
+      "imageUrl": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Blitzcrank.png"
     },
     {
       "id": "lol-brand",
@@ -3105,11 +3105,11 @@
       "channel": "UI Sprite",
       "format": "PNG (Data Dragon)",
       "pak": "ddragon.leagueoflegends.com",
-      "path": "/LoL/16.23.1/Champion/Brand",
-      "build": "16.23.1",
+      "path": "/LoL/16.24.1/Champion/Brand",
+      "build": "16.24.1",
       "isNew": true,
       "hash": "brand",
-      "imageUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Brand.png"
+      "imageUrl": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Brand.png"
     },
     {
       "id": "lol-braum",
@@ -3121,11 +3121,11 @@
       "channel": "UI Sprite",
       "format": "PNG (Data Dragon)",
       "pak": "ddragon.leagueoflegends.com",
-      "path": "/LoL/16.23.1/Champion/Braum",
-      "build": "16.23.1",
+      "path": "/LoL/16.24.1/Champion/Braum",
+      "build": "16.24.1",
       "isNew": true,
       "hash": "braum",
-      "imageUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Braum.png"
+      "imageUrl": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Braum.png"
     },
     {
       "id": "lol-briar",
@@ -3137,11 +3137,11 @@
       "channel": "UI Sprite",
       "format": "PNG (Data Dragon)",
       "pak": "ddragon.leagueoflegends.com",
-      "path": "/LoL/16.23.1/Champion/Briar",
-      "build": "16.23.1",
+      "path": "/LoL/16.24.1/Champion/Briar",
+      "build": "16.24.1",
       "isNew": true,
       "hash": "briar",
-      "imageUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Briar.png"
+      "imageUrl": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Briar.png"
     },
     {
       "id": "lol-caitlyn",
@@ -3153,11 +3153,11 @@
       "channel": "UI Sprite",
       "format": "PNG (Data Dragon)",
       "pak": "ddragon.leagueoflegends.com",
-      "path": "/LoL/16.23.1/Champion/Caitlyn",
-      "build": "16.23.1",
+      "path": "/LoL/16.24.1/Champion/Caitlyn",
+      "build": "16.24.1",
       "isNew": true,
       "hash": "caitlyn",
-      "imageUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Caitlyn.png"
+      "imageUrl": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Caitlyn.png"
     },
     {
       "id": "lol-camille",
@@ -3169,11 +3169,11 @@
       "channel": "UI Sprite",
       "format": "PNG (Data Dragon)",
       "pak": "ddragon.leagueoflegends.com",
-      "path": "/LoL/16.23.1/Champion/Camille",
-      "build": "16.23.1",
+      "path": "/LoL/16.24.1/Champion/Camille",
+      "build": "16.24.1",
       "isNew": true,
       "hash": "camille",
-      "imageUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Camille.png"
+      "imageUrl": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Camille.png"
     },
     {
       "id": "lol-cassiopeia",
@@ -3185,11 +3185,11 @@
       "channel": "UI Sprite",
       "format": "PNG (Data Dragon)",
       "pak": "ddragon.leagueoflegends.com",
-      "path": "/LoL/16.23.1/Champion/Cassiopeia",
-      "build": "16.23.1",
+      "path": "/LoL/16.24.1/Champion/Cassiopeia",
+      "build": "16.24.1",
       "isNew": true,
       "hash": "cassiopeia",
-      "imageUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Cassiopeia.png"
+      "imageUrl": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Cassiopeia.png"
     },
     {
       "id": "lol-chogath",
@@ -3201,11 +3201,11 @@
       "channel": "UI Sprite",
       "format": "PNG (Data Dragon)",
       "pak": "ddragon.leagueoflegends.com",
-      "path": "/LoL/16.23.1/Champion/Chogath",
-      "build": "16.23.1",
+      "path": "/LoL/16.24.1/Champion/Chogath",
+      "build": "16.24.1",
       "isNew": true,
       "hash": "chogath",
-      "imageUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Chogath.png"
+      "imageUrl": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Chogath.png"
     },
     {
       "id": "lol-corki",
@@ -3217,11 +3217,11 @@
       "channel": "UI Sprite",
       "format": "PNG (Data Dragon)",
       "pak": "ddragon.leagueoflegends.com",
-      "path": "/LoL/16.23.1/Champion/Corki",
-      "build": "16.23.1",
+      "path": "/LoL/16.24.1/Champion/Corki",
+      "build": "16.24.1",
       "isNew": true,
       "hash": "corki",
-      "imageUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Corki.png"
+      "imageUrl": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Corki.png"
     },
     {
       "id": "lol-darius",
@@ -3233,11 +3233,11 @@
       "channel": "UI Sprite",
       "format": "PNG (Data Dragon)",
       "pak": "ddragon.leagueoflegends.com",
-      "path": "/LoL/16.23.1/Champion/Darius",
-      "build": "16.23.1",
+      "path": "/LoL/16.24.1/Champion/Darius",
+      "build": "16.24.1",
       "isNew": true,
       "hash": "darius",
-      "imageUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Darius.png"
+      "imageUrl": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Darius.png"
     },
     {
       "id": "lol-diana",
@@ -3249,11 +3249,11 @@
       "channel": "UI Sprite",
       "format": "PNG (Data Dragon)",
       "pak": "ddragon.leagueoflegends.com",
-      "path": "/LoL/16.23.1/Champion/Diana",
-      "build": "16.23.1",
+      "path": "/LoL/16.24.1/Champion/Diana",
+      "build": "16.24.1",
       "isNew": true,
       "hash": "diana",
-      "imageUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Diana.png"
+      "imageUrl": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Diana.png"
     },
     {
       "id": "lol-draven",
@@ -3265,11 +3265,11 @@
       "channel": "UI Sprite",
       "format": "PNG (Data Dragon)",
       "pak": "ddragon.leagueoflegends.com",
-      "path": "/LoL/16.23.1/Champion/Draven",
-      "build": "16.23.1",
+      "path": "/LoL/16.24.1/Champion/Draven",
+      "build": "16.24.1",
       "isNew": true,
       "hash": "draven",
-      "imageUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Draven.png"
+      "imageUrl": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Draven.png"
     },
     {
       "id": "lol-drmundo",
@@ -3281,11 +3281,11 @@
       "channel": "UI Sprite",
       "format": "PNG (Data Dragon)",
       "pak": "ddragon.leagueoflegends.com",
-      "path": "/LoL/16.23.1/Champion/DrMundo",
-      "build": "16.23.1",
+      "path": "/LoL/16.24.1/Champion/DrMundo",
+      "build": "16.24.1",
       "isNew": true,
       "hash": "drmundo",
-      "imageUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/DrMundo.png"
+      "imageUrl": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/DrMundo.png"
     },
     {
       "id": "lol-ekko",
@@ -3297,11 +3297,11 @@
       "channel": "UI Sprite",
       "format": "PNG (Data Dragon)",
       "pak": "ddragon.leagueoflegends.com",
-      "path": "/LoL/16.23.1/Champion/Ekko",
-      "build": "16.23.1",
+      "path": "/LoL/16.24.1/Champion/Ekko",
+      "build": "16.24.1",
       "isNew": true,
       "hash": "ekko",
-      "imageUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Ekko.png"
+      "imageUrl": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Ekko.png"
     },
     {
       "id": "lol-elise",
@@ -3313,11 +3313,11 @@
       "channel": "UI Sprite",
       "format": "PNG (Data Dragon)",
       "pak": "ddragon.leagueoflegends.com",
-      "path": "/LoL/16.23.1/Champion/Elise",
-      "build": "16.23.1",
+      "path": "/LoL/16.24.1/Champion/Elise",
+      "build": "16.24.1",
       "isNew": true,
       "hash": "elise",
-      "imageUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Elise.png"
+      "imageUrl": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Elise.png"
     },
     {
       "id": "lol-evelynn",
@@ -3329,11 +3329,11 @@
       "channel": "UI Sprite",
       "format": "PNG (Data Dragon)",
       "pak": "ddragon.leagueoflegends.com",
-      "path": "/LoL/16.23.1/Champion/Evelynn",
-      "build": "16.23.1",
+      "path": "/LoL/16.24.1/Champion/Evelynn",
+      "build": "16.24.1",
       "isNew": true,
       "hash": "evelynn",
-      "imageUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Evelynn.png"
+      "imageUrl": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Evelynn.png"
     },
     {
       "id": "lol-ezreal",
@@ -3345,11 +3345,11 @@
       "channel": "UI Sprite",
       "format": "PNG (Data Dragon)",
       "pak": "ddragon.leagueoflegends.com",
-      "path": "/LoL/16.23.1/Champion/Ezreal",
-      "build": "16.23.1",
+      "path": "/LoL/16.24.1/Champion/Ezreal",
+      "build": "16.24.1",
       "isNew": true,
       "hash": "ezreal",
-      "imageUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Ezreal.png"
+      "imageUrl": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Ezreal.png"
     },
     {
       "id": "lol-fiddlesticks",
@@ -3361,11 +3361,11 @@
       "channel": "UI Sprite",
       "format": "PNG (Data Dragon)",
       "pak": "ddragon.leagueoflegends.com",
-      "path": "/LoL/16.23.1/Champion/Fiddlesticks",
-      "build": "16.23.1",
+      "path": "/LoL/16.24.1/Champion/Fiddlesticks",
+      "build": "16.24.1",
       "isNew": true,
       "hash": "fiddlesticks",
-      "imageUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Fiddlesticks.png"
+      "imageUrl": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Fiddlesticks.png"
     },
     {
       "id": "lol-fiora",
@@ -3377,11 +3377,11 @@
       "channel": "UI Sprite",
       "format": "PNG (Data Dragon)",
       "pak": "ddragon.leagueoflegends.com",
-      "path": "/LoL/16.23.1/Champion/Fiora",
-      "build": "16.23.1",
+      "path": "/LoL/16.24.1/Champion/Fiora",
+      "build": "16.24.1",
       "isNew": true,
       "hash": "fiora",
-      "imageUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Fiora.png"
+      "imageUrl": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Fiora.png"
     },
     {
       "id": "lol-fizz",
@@ -3393,11 +3393,11 @@
       "channel": "UI Sprite",
       "format": "PNG (Data Dragon)",
       "pak": "ddragon.leagueoflegends.com",
-      "path": "/LoL/16.23.1/Champion/Fizz",
-      "build": "16.23.1",
+      "path": "/LoL/16.24.1/Champion/Fizz",
+      "build": "16.24.1",
       "isNew": true,
       "hash": "fizz",
-      "imageUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Fizz.png"
+      "imageUrl": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Fizz.png"
     },
     {
       "id": "lol-galio",
@@ -3409,11 +3409,11 @@
       "channel": "UI Sprite",
       "format": "PNG (Data Dragon)",
       "pak": "ddragon.leagueoflegends.com",
-      "path": "/LoL/16.23.1/Champion/Galio",
-      "build": "16.23.1",
+      "path": "/LoL/16.24.1/Champion/Galio",
+      "build": "16.24.1",
       "isNew": true,
       "hash": "galio",
-      "imageUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Galio.png"
+      "imageUrl": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Galio.png"
     },
     {
       "id": "lol-gangplank",
@@ -3425,11 +3425,11 @@
       "channel": "UI Sprite",
       "format": "PNG (Data Dragon)",
       "pak": "ddragon.leagueoflegends.com",
-      "path": "/LoL/16.23.1/Champion/Gangplank",
-      "build": "16.23.1",
+      "path": "/LoL/16.24.1/Champion/Gangplank",
+      "build": "16.24.1",
       "isNew": true,
       "hash": "gangplank",
-      "imageUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Gangplank.png"
+      "imageUrl": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Gangplank.png"
     },
     {
       "id": "lol-garen",
@@ -3441,11 +3441,11 @@
       "channel": "UI Sprite",
       "format": "PNG (Data Dragon)",
       "pak": "ddragon.leagueoflegends.com",
-      "path": "/LoL/16.23.1/Champion/Garen",
-      "build": "16.23.1",
+      "path": "/LoL/16.24.1/Champion/Garen",
+      "build": "16.24.1",
       "isNew": true,
       "hash": "garen",
-      "imageUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Garen.png"
+      "imageUrl": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Garen.png"
     },
     {
       "id": "lol-gnar",
@@ -3457,11 +3457,11 @@
       "channel": "UI Sprite",
       "format": "PNG (Data Dragon)",
       "pak": "ddragon.leagueoflegends.com",
-      "path": "/LoL/16.23.1/Champion/Gnar",
-      "build": "16.23.1",
+      "path": "/LoL/16.24.1/Champion/Gnar",
+      "build": "16.24.1",
       "isNew": true,
       "hash": "gnar",
-      "imageUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Gnar.png"
+      "imageUrl": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Gnar.png"
     },
     {
       "id": "lol-gragas",
@@ -3473,11 +3473,11 @@
       "channel": "UI Sprite",
       "format": "PNG (Data Dragon)",
       "pak": "ddragon.leagueoflegends.com",
-      "path": "/LoL/16.23.1/Champion/Gragas",
-      "build": "16.23.1",
+      "path": "/LoL/16.24.1/Champion/Gragas",
+      "build": "16.24.1",
       "isNew": true,
       "hash": "gragas",
-      "imageUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Gragas.png"
+      "imageUrl": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Gragas.png"
     },
     {
       "id": "lol-graves",
@@ -3489,11 +3489,11 @@
       "channel": "UI Sprite",
       "format": "PNG (Data Dragon)",
       "pak": "ddragon.leagueoflegends.com",
-      "path": "/LoL/16.23.1/Champion/Graves",
-      "build": "16.23.1",
+      "path": "/LoL/16.24.1/Champion/Graves",
+      "build": "16.24.1",
       "isNew": true,
       "hash": "graves",
-      "imageUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Graves.png"
+      "imageUrl": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Graves.png"
     },
     {
       "id": "lol-gwen",
@@ -3505,11 +3505,11 @@
       "channel": "UI Sprite",
       "format": "PNG (Data Dragon)",
       "pak": "ddragon.leagueoflegends.com",
-      "path": "/LoL/16.23.1/Champion/Gwen",
-      "build": "16.23.1",
+      "path": "/LoL/16.24.1/Champion/Gwen",
+      "build": "16.24.1",
       "isNew": true,
       "hash": "gwen",
-      "imageUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Gwen.png"
+      "imageUrl": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Gwen.png"
     },
     {
       "id": "lol-hecarim",
@@ -3521,11 +3521,11 @@
       "channel": "UI Sprite",
       "format": "PNG (Data Dragon)",
       "pak": "ddragon.leagueoflegends.com",
-      "path": "/LoL/16.23.1/Champion/Hecarim",
-      "build": "16.23.1",
+      "path": "/LoL/16.24.1/Champion/Hecarim",
+      "build": "16.24.1",
       "isNew": true,
       "hash": "hecarim",
-      "imageUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Hecarim.png"
+      "imageUrl": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Hecarim.png"
     },
     {
       "id": "lol-heimerdinger",
@@ -3537,11 +3537,11 @@
       "channel": "UI Sprite",
       "format": "PNG (Data Dragon)",
       "pak": "ddragon.leagueoflegends.com",
-      "path": "/LoL/16.23.1/Champion/Heimerdinger",
-      "build": "16.23.1",
+      "path": "/LoL/16.24.1/Champion/Heimerdinger",
+      "build": "16.24.1",
       "isNew": true,
       "hash": "heimerdinger",
-      "imageUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Heimerdinger.png"
+      "imageUrl": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Heimerdinger.png"
     },
     {
       "id": "lol-hwei",
@@ -3553,11 +3553,11 @@
       "channel": "UI Sprite",
       "format": "PNG (Data Dragon)",
       "pak": "ddragon.leagueoflegends.com",
-      "path": "/LoL/16.23.1/Champion/Hwei",
-      "build": "16.23.1",
+      "path": "/LoL/16.24.1/Champion/Hwei",
+      "build": "16.24.1",
       "isNew": true,
       "hash": "hwei",
-      "imageUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Hwei.png"
+      "imageUrl": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Hwei.png"
     },
     {
       "id": "lol-illaoi",
@@ -3569,11 +3569,11 @@
       "channel": "UI Sprite",
       "format": "PNG (Data Dragon)",
       "pak": "ddragon.leagueoflegends.com",
-      "path": "/LoL/16.23.1/Champion/Illaoi",
-      "build": "16.23.1",
+      "path": "/LoL/16.24.1/Champion/Illaoi",
+      "build": "16.24.1",
       "isNew": true,
       "hash": "illaoi",
-      "imageUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Illaoi.png"
+      "imageUrl": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Illaoi.png"
     },
     {
       "id": "lol-irelia",
@@ -3585,11 +3585,11 @@
       "channel": "UI Sprite",
       "format": "PNG (Data Dragon)",
       "pak": "ddragon.leagueoflegends.com",
-      "path": "/LoL/16.23.1/Champion/Irelia",
-      "build": "16.23.1",
+      "path": "/LoL/16.24.1/Champion/Irelia",
+      "build": "16.24.1",
       "isNew": true,
       "hash": "irelia",
-      "imageUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Irelia.png"
+      "imageUrl": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Irelia.png"
     },
     {
       "id": "lol-ivern",
@@ -3601,11 +3601,11 @@
       "channel": "UI Sprite",
       "format": "PNG (Data Dragon)",
       "pak": "ddragon.leagueoflegends.com",
-      "path": "/LoL/16.23.1/Champion/Ivern",
-      "build": "16.23.1",
+      "path": "/LoL/16.24.1/Champion/Ivern",
+      "build": "16.24.1",
       "isNew": true,
       "hash": "ivern",
-      "imageUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Ivern.png"
+      "imageUrl": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Ivern.png"
     },
     {
       "id": "lol-janna",
@@ -3617,11 +3617,11 @@
       "channel": "UI Sprite",
       "format": "PNG (Data Dragon)",
       "pak": "ddragon.leagueoflegends.com",
-      "path": "/LoL/16.23.1/Champion/Janna",
-      "build": "16.23.1",
+      "path": "/LoL/16.24.1/Champion/Janna",
+      "build": "16.24.1",
       "isNew": true,
       "hash": "janna",
-      "imageUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Janna.png"
+      "imageUrl": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Janna.png"
     },
     {
       "id": "lol-jarvaniv",
@@ -3633,11 +3633,11 @@
       "channel": "UI Sprite",
       "format": "PNG (Data Dragon)",
       "pak": "ddragon.leagueoflegends.com",
-      "path": "/LoL/16.23.1/Champion/JarvanIV",
-      "build": "16.23.1",
+      "path": "/LoL/16.24.1/Champion/JarvanIV",
+      "build": "16.24.1",
       "isNew": true,
       "hash": "jarvaniv",
-      "imageUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/JarvanIV.png"
+      "imageUrl": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/JarvanIV.png"
     },
     {
       "id": "lol-jax",
@@ -3649,11 +3649,11 @@
       "channel": "UI Sprite",
       "format": "PNG (Data Dragon)",
       "pak": "ddragon.leagueoflegends.com",
-      "path": "/LoL/16.23.1/Champion/Jax",
-      "build": "16.23.1",
+      "path": "/LoL/16.24.1/Champion/Jax",
+      "build": "16.24.1",
       "isNew": true,
       "hash": "jax",
-      "imageUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Jax.png"
+      "imageUrl": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Jax.png"
     },
     {
       "id": "lol-jayce",
@@ -3665,11 +3665,11 @@
       "channel": "UI Sprite",
       "format": "PNG (Data Dragon)",
       "pak": "ddragon.leagueoflegends.com",
-      "path": "/LoL/16.23.1/Champion/Jayce",
-      "build": "16.23.1",
+      "path": "/LoL/16.24.1/Champion/Jayce",
+      "build": "16.24.1",
       "isNew": true,
       "hash": "jayce",
-      "imageUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Jayce.png"
+      "imageUrl": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Jayce.png"
     },
     {
       "id": "lol-jhin",
@@ -3681,11 +3681,11 @@
       "channel": "UI Sprite",
       "format": "PNG (Data Dragon)",
       "pak": "ddragon.leagueoflegends.com",
-      "path": "/LoL/16.23.1/Champion/Jhin",
-      "build": "16.23.1",
+      "path": "/LoL/16.24.1/Champion/Jhin",
+      "build": "16.24.1",
       "isNew": true,
       "hash": "jhin",
-      "imageUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Jhin.png"
+      "imageUrl": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Jhin.png"
     },
     {
       "id": "lol-jinx",
@@ -3697,11 +3697,11 @@
       "channel": "UI Sprite",
       "format": "PNG (Data Dragon)",
       "pak": "ddragon.leagueoflegends.com",
-      "path": "/LoL/16.23.1/Champion/Jinx",
-      "build": "16.23.1",
+      "path": "/LoL/16.24.1/Champion/Jinx",
+      "build": "16.24.1",
       "isNew": true,
       "hash": "jinx",
-      "imageUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Jinx.png"
+      "imageUrl": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Jinx.png"
     },
     {
       "id": "lol-kaisa",
@@ -3713,11 +3713,11 @@
       "channel": "UI Sprite",
       "format": "PNG (Data Dragon)",
       "pak": "ddragon.leagueoflegends.com",
-      "path": "/LoL/16.23.1/Champion/Kaisa",
-      "build": "16.23.1",
+      "path": "/LoL/16.24.1/Champion/Kaisa",
+      "build": "16.24.1",
       "isNew": true,
       "hash": "kaisa",
-      "imageUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Kaisa.png"
+      "imageUrl": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Kaisa.png"
     },
     {
       "id": "lol-kalista",
@@ -3729,11 +3729,11 @@
       "channel": "UI Sprite",
       "format": "PNG (Data Dragon)",
       "pak": "ddragon.leagueoflegends.com",
-      "path": "/LoL/16.23.1/Champion/Kalista",
-      "build": "16.23.1",
+      "path": "/LoL/16.24.1/Champion/Kalista",
+      "build": "16.24.1",
       "isNew": true,
       "hash": "kalista",
-      "imageUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Kalista.png"
+      "imageUrl": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Kalista.png"
     },
     {
       "id": "lol-karma",
@@ -3745,11 +3745,11 @@
       "channel": "UI Sprite",
       "format": "PNG (Data Dragon)",
       "pak": "ddragon.leagueoflegends.com",
-      "path": "/LoL/16.23.1/Champion/Karma",
-      "build": "16.23.1",
+      "path": "/LoL/16.24.1/Champion/Karma",
+      "build": "16.24.1",
       "isNew": true,
       "hash": "karma",
-      "imageUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Karma.png"
+      "imageUrl": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Karma.png"
     },
     {
       "id": "lol-karthus",
@@ -3761,11 +3761,11 @@
       "channel": "UI Sprite",
       "format": "PNG (Data Dragon)",
       "pak": "ddragon.leagueoflegends.com",
-      "path": "/LoL/16.23.1/Champion/Karthus",
-      "build": "16.23.1",
+      "path": "/LoL/16.24.1/Champion/Karthus",
+      "build": "16.24.1",
       "isNew": true,
       "hash": "karthus",
-      "imageUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Karthus.png"
+      "imageUrl": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Karthus.png"
     },
     {
       "id": "lol-kassadin",
@@ -3777,11 +3777,11 @@
       "channel": "UI Sprite",
       "format": "PNG (Data Dragon)",
       "pak": "ddragon.leagueoflegends.com",
-      "path": "/LoL/16.23.1/Champion/Kassadin",
-      "build": "16.23.1",
+      "path": "/LoL/16.24.1/Champion/Kassadin",
+      "build": "16.24.1",
       "isNew": true,
       "hash": "kassadin",
-      "imageUrl": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Kassadin.png"
+      "imageUrl": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Kassadin.png"
     }
   ]
 }
