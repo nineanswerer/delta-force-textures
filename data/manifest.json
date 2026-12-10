@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T08:58:45.814271+00:00",
+  "generatedAt": "2026-12-10T02:05:47.047276+00:00",
   "sources": {
     "deltaForce": "BWIKI (97 items)",
     "valorant": "13.11.00.6022148",
@@ -282,6 +282,38 @@
     {
       "id": "df-wiki-017",
       "game": "三角洲行动",
+      "name": "AZ3-超临界.jpg",
+      "zhName": "AZ3-超临界",
+      "category": "图鉴资产",
+      "resolution": 512,
+      "channel": "UI Sprite",
+      "format": "JPG (BWIKI CDN)",
+      "pak": "wiki.biligame.com",
+      "path": "/DeltaForce/BWIKI/AZ3-超临界.jpg",
+      "build": "2026-12-09",
+      "isNew": true,
+      "hash": "",
+      "imageUrl": "https://patchwiki.biligame.com/images/deltaoperation2024/9/98/hdskdkgr68k2yhjnzyhtoe09dhwjlmg.jpg"
+    },
+    {
+      "id": "df-wiki-018",
+      "game": "三角洲行动",
+      "name": "AZ3核电站.jpg",
+      "zhName": "AZ3核电站",
+      "category": "图鉴资产",
+      "resolution": 512,
+      "channel": "UI Sprite",
+      "format": "JPG (BWIKI CDN)",
+      "pak": "wiki.biligame.com",
+      "path": "/DeltaForce/BWIKI/AZ3核电站.jpg",
+      "build": "2026-12-09",
+      "isNew": true,
+      "hash": "",
+      "imageUrl": "https://patchwiki.biligame.com/images/deltaoperation2024/d/dd/ld8cliq6f250fnep9vq8k9t4aix1m2c.jpg"
+    },
+    {
+      "id": "df-wiki-019",
+      "game": "三角洲行动",
       "name": "Aboutdf.jpeg",
       "zhName": "Aboutdf",
       "category": "图鉴资产",
@@ -296,7 +328,7 @@
       "imageUrl": "https://patchwiki.biligame.com/images/deltaoperation2024/0/07/bpp4v677q5mnov35rtm9fzd4w15j0ct.jpg"
     },
     {
-      "id": "df-wiki-018",
+      "id": "df-wiki-020",
       "game": "三角洲行动",
       "name": "Attack_icon.png",
       "zhName": "Attack icon",
@@ -312,7 +344,7 @@
       "imageUrl": "https://patchwiki.biligame.com/images/deltaoperation2024/5/57/fswfa2kifnt4b7wpckek451zvw1gpek.png"
     },
     {
-      "id": "df-wiki-019",
+      "id": "df-wiki-021",
       "game": "三角洲行动",
       "name": "Card_Alexei_Anni1_B.png",
       "zhName": "Card Alexei Anni1 B",
@@ -328,7 +360,7 @@
       "imageUrl": "https://patchwiki.biligame.com/images/deltaoperation2024/0/07/j2m4eeo1xrdx8r8zkzycvo5tqiohjcg.png"
     },
     {
-      "id": "df-wiki-020",
+      "id": "df-wiki-022",
       "game": "三角洲行动",
       "name": "Card_Claire_Anni1_B.png",
       "zhName": "Card Claire Anni1 B",
@@ -344,7 +376,7 @@
       "imageUrl": "https://patchwiki.biligame.com/images/deltaoperation2024/6/6a/30wup33z6sfga2ws5i6y0hmqt9llczi.png"
     },
     {
-      "id": "df-wiki-021",
+      "id": "df-wiki-023",
       "game": "三角洲行动",
       "name": "Card_Claire_Default_C.png",
       "zhName": "Card Claire Default C",
@@ -360,7 +392,7 @@
       "imageUrl": "https://patchwiki.biligame.com/images/deltaoperation2024/5/56/jixpno04nxsr8hnsi6efor4523fm5n1.png"
     },
     {
-      "id": "df-wiki-022",
+      "id": "df-wiki-024",
       "game": "三角洲行动",
       "name": "Card_David_Default_C.png",
       "zhName": "Card David Default C",
@@ -376,7 +408,7 @@
       "imageUrl": "https://patchwiki.biligame.com/images/deltaoperation2024/7/79/ttmw7hfkzgamnnpjbkly156xtmh4y2p.png"
     },
     {
-      "id": "df-wiki-023",
+      "id": "df-wiki-025",
       "game": "三角洲行动",
       "name": "Card_David_Forest_B.png",
       "zhName": "Card David Forest B",
@@ -392,7 +424,7 @@
       "imageUrl": "https://patchwiki.biligame.com/images/deltaoperation2024/8/8a/3pgesnqx1d9dej1f6qyt7441vpw3cq9.png"
     },
     {
-      "id": "df-wiki-024",
+      "id": "df-wiki-026",
       "game": "三角洲行动",
       "name": "Card_Elio_Default_C.png",
       "zhName": "Card Elio Default C",
@@ -408,7 +440,7 @@
       "imageUrl": "https://patchwiki.biligame.com/images/deltaoperation2024/3/33/79gez5j4rzjyjuvm5dg5egrb402b456.png"
     },
     {
-      "id": "df-wiki-025",
+      "id": "df-wiki-027",
       "game": "三角洲行动",
       "name": "Card_Kai_Default_C.png",
       "zhName": "Card Kai Default C",
@@ -424,7 +456,7 @@
       "imageUrl": "https://patchwiki.biligame.com/images/deltaoperation2024/f/ff/fks45io9mq6xvyctbyifhrwrhj6izq4.png"
     },
     {
-      "id": "df-wiki-026",
+      "id": "df-wiki-028",
       "game": "三角洲行动",
       "name": "Card_Kai_SXI253M_07_B.png",
       "zhName": "Card Kai SXI253M 07 B",
@@ -440,7 +472,7 @@
       "imageUrl": "https://patchwiki.biligame.com/images/deltaoperation2024/9/92/sucmdhzjwqazy2hp8jffoe6a4ca6f9a.png"
     },
     {
-      "id": "df-wiki-027",
+      "id": "df-wiki-029",
       "game": "三角洲行动",
       "name": "Card_Kai_Subrosa_A.png",
       "zhName": "Card Kai Subrosa A",
@@ -456,7 +488,7 @@
       "imageUrl": "https://patchwiki.biligame.com/images/deltaoperation2024/f/fe/6ozia8vk32cojxjsiszugt7td33bsqp.png"
     },
     {
-      "id": "df-wiki-028",
+      "id": "df-wiki-030",
       "game": "三角洲行动",
       "name": "Card_Landon_20_Default_B.png",
       "zhName": "Card Landon 20 Default B",
@@ -472,7 +504,7 @@
       "imageUrl": "https://patchwiki.biligame.com/images/deltaoperation2024/e/e5/j94ftsmukyrczckw9r302vbvksg9wps.png"
     },
     {
-      "id": "df-wiki-029",
+      "id": "df-wiki-031",
       "game": "三角洲行动",
       "name": "Card_Luna_Default_C.png",
       "zhName": "Card Luna Default C",
@@ -488,7 +520,7 @@
       "imageUrl": "https://patchwiki.biligame.com/images/deltaoperation2024/2/26/p530paukh3uzyklnk7d1e20uze4oz7d.png"
     },
     {
-      "id": "df-wiki-030",
+      "id": "df-wiki-032",
       "game": "三角洲行动",
       "name": "Card_Luna_Sky_A.png",
       "zhName": "Card Luna Sky A",
@@ -504,7 +536,7 @@
       "imageUrl": "https://patchwiki.biligame.com/images/deltaoperation2024/2/20/9eblsrlzvefooy7wyapv4xlnaaqpq4e.png"
     },
     {
-      "id": "df-wiki-031",
+      "id": "df-wiki-033",
       "game": "三角洲行动",
       "name": "Card_Ma1_Lina_Origin_C.png",
       "zhName": "Card Ma1 Lina Origin C",
@@ -520,7 +552,7 @@
       "imageUrl": "https://patchwiki.biligame.com/images/deltaoperation2024/0/00/bq99fc2guhfrz1xt1adgcgmu3d1k7o7.png"
     },
     {
-      "id": "df-wiki-032",
+      "id": "df-wiki-034",
       "game": "三角洲行动",
       "name": "Card_Mai_AN252G_xl_2_A.png",
       "zhName": "Card Mai AN252G xl 2 A",
@@ -536,7 +568,7 @@
       "imageUrl": "https://patchwiki.biligame.com/images/deltaoperation2024/0/00/898b1ang1hm484knitoiid9cm7iwduz.png"
     },
     {
-      "id": "df-wiki-033",
+      "id": "df-wiki-035",
       "game": "三角洲行动",
       "name": "Card_Mai_Default_C.png",
       "zhName": "Card Mai Default C",
@@ -552,7 +584,7 @@
       "imageUrl": "https://patchwiki.biligame.com/images/deltaoperation2024/2/22/aqfmnl5jipgh3xntk9n98z0cjgznok7.png"
     },
     {
-      "id": "df-wiki-034",
+      "id": "df-wiki-036",
       "game": "三角洲行动",
       "name": "Card_Mai_ink1_A.png",
       "zhName": "Card Mai ink1 A",
@@ -568,7 +600,7 @@
       "imageUrl": "https://patchwiki.biligame.com/images/deltaoperation2024/5/56/5nutv2xrvljnqfmts41764bi1q796q4.png"
     },
     {
-      "id": "df-wiki-035",
+      "id": "df-wiki-037",
       "game": "三角洲行动",
       "name": "Card_Roy_Default_C.png",
       "zhName": "Card Roy Default C",
@@ -584,7 +616,7 @@
       "imageUrl": "https://patchwiki.biligame.com/images/deltaoperation2024/9/97/plp20oqxxqijptccz6xuahyyk671yjv.png"
     },
     {
-      "id": "df-wiki-036",
+      "id": "df-wiki-038",
       "game": "三角洲行动",
       "name": "Card_Roy_Lethal_B.png",
       "zhName": "Card Roy Lethal B",
@@ -600,7 +632,7 @@
       "imageUrl": "https://patchwiki.biligame.com/images/deltaoperation2024/3/3f/c9bc2sqr08d9l6qm7nc0syxq9vxdrzp.png"
     },
     {
-      "id": "df-wiki-037",
+      "id": "df-wiki-039",
       "game": "三角洲行动",
       "name": "Card_Smee_Executor_B.png",
       "zhName": "Card Smee Executor B",
@@ -616,7 +648,7 @@
       "imageUrl": "https://patchwiki.biligame.com/images/deltaoperation2024/a/a0/fnd20sz3o1qg3qsyw0c4wu5jjzi7tdb.png"
     },
     {
-      "id": "df-wiki-038",
+      "id": "df-wiki-040",
       "game": "三角洲行动",
       "name": "Card_Terry_Default_C.png",
       "zhName": "Card Terry Default C",
@@ -632,7 +664,7 @@
       "imageUrl": "https://patchwiki.biligame.com/images/deltaoperation2024/3/34/4d0na0f0qizyhgqjya12bchs454i3sl.png"
     },
     {
-      "id": "df-wiki-039",
+      "id": "df-wiki-041",
       "game": "三角洲行动",
       "name": "Card_Terry_Monarch_B.png",
       "zhName": "Card Terry Monarch B",
@@ -648,7 +680,7 @@
       "imageUrl": "https://patchwiki.biligame.com/images/deltaoperation2024/3/3e/pb3rzz1s874l9vo2mstzh4g8dsatrl7.png"
     },
     {
-      "id": "df-wiki-040",
+      "id": "df-wiki-042",
       "game": "三角洲行动",
       "name": "Card_Wang_Anni1_B.png",
       "zhName": "Card Wang Anni1 B",
@@ -664,7 +696,7 @@
       "imageUrl": "https://patchwiki.biligame.com/images/deltaoperation2024/4/48/7xn4yockqozpbuei1tcxzaa54j3q06o.png"
     },
     {
-      "id": "df-wiki-041",
+      "id": "df-wiki-043",
       "game": "三角洲行动",
       "name": "Card_Wang_Default_C.png",
       "zhName": "Card Wang Default C",
@@ -680,7 +712,7 @@
       "imageUrl": "https://patchwiki.biligame.com/images/deltaoperation2024/8/8f/lt8rz22hr4ta9y66wn8udtwthds97nn.png"
     },
     {
-      "id": "df-wiki-042",
+      "id": "df-wiki-044",
       "game": "三角洲行动",
       "name": "Card_Wang_LingXiao_A.png",
       "zhName": "Card Wang LingXiao A",
@@ -696,7 +728,7 @@
       "imageUrl": "https://patchwiki.biligame.com/images/deltaoperation2024/3/33/okq06fa55ukro20ivttyqy3hdujr8c5.png"
     },
     {
-      "id": "df-wiki-043",
+      "id": "df-wiki-045",
       "game": "三角洲行动",
       "name": "Card_Wang_WoA_B.png",
       "zhName": "Card Wang WoA B",
@@ -712,7 +744,7 @@
       "imageUrl": "https://patchwiki.biligame.com/images/deltaoperation2024/a/aa/tqffdeumcnwcyc3135rci38ir8pt1c5.png"
     },
     {
-      "id": "df-wiki-044",
+      "id": "df-wiki-046",
       "game": "三角洲行动",
       "name": "Card_Wang_YZ251C_B.png",
       "zhName": "Card Wang YZ251C B",
@@ -728,7 +760,7 @@
       "imageUrl": "https://patchwiki.biligame.com/images/deltaoperation2024/c/ca/a9yexqe7b79xlrwxkczndz0p9sr1wfw.png"
     },
     {
-      "id": "df-wiki-045",
+      "id": "df-wiki-047",
       "game": "三角洲行动",
       "name": "Card_Zoya_Default_C.png",
       "zhName": "Card Zoya Default C",
@@ -744,7 +776,7 @@
       "imageUrl": "https://patchwiki.biligame.com/images/deltaoperation2024/a/ae/r3ixhiliefiqtxjx2rb0k19o5fk1c7w.png"
     },
     {
-      "id": "df-wiki-046",
+      "id": "df-wiki-048",
       "game": "三角洲行动",
       "name": "Card_she4_Rashid_Default_C.png",
       "zhName": "Card she4 Rashid Default C",
@@ -760,7 +792,7 @@
       "imageUrl": "https://patchwiki.biligame.com/images/deltaoperation2024/2/2f/f6gq1ngctz5wf06x6wbsi096fxeg7vk.png"
     },
     {
-      "id": "df-wiki-047",
+      "id": "df-wiki-049",
       "game": "三角洲行动",
       "name": "DM_20240614191555_001.png",
       "zhName": "DM 20240614191555 001",
@@ -776,7 +808,7 @@
       "imageUrl": "https://patchwiki.biligame.com/images/deltaoperation2024/9/9a/nag3qcvjvyngu9elbcnhje0v0jera1o.png"
     },
     {
-      "id": "df-wiki-048",
+      "id": "df-wiki-050",
       "game": "三角洲行动",
       "name": "DM_20240614191556_001.png",
       "zhName": "DM 20240614191556 001",
@@ -792,7 +824,7 @@
       "imageUrl": "https://patchwiki.biligame.com/images/deltaoperation2024/a/a0/fx34p6r2r873zpz1uj8tuaa06ldewfd.png"
     },
     {
-      "id": "df-wiki-049",
+      "id": "df-wiki-051",
       "game": "三角洲行动",
       "name": "DM_20240614214823_001.jpg",
       "zhName": "DM 20240614214823 001",
@@ -808,7 +840,7 @@
       "imageUrl": "https://patchwiki.biligame.com/images/deltaoperation2024/b/b3/np8ar2w18m4fu6g2g5frwf0apfzh04d.jpg"
     },
     {
-      "id": "df-wiki-050",
+      "id": "df-wiki-052",
       "game": "三角洲行动",
       "name": "DM_20240614214832_001.png",
       "zhName": "DM 20240614214832 001",
@@ -824,7 +856,7 @@
       "imageUrl": "https://patchwiki.biligame.com/images/deltaoperation2024/6/63/6j3g6nayarjqq72nsgmts26ssu1535w.png"
     },
     {
-      "id": "df-wiki-051",
+      "id": "df-wiki-053",
       "game": "三角洲行动",
       "name": "DM_20240614214834_001.jpg",
       "zhName": "DM 20240614214834 001",
@@ -840,7 +872,7 @@
       "imageUrl": "https://patchwiki.biligame.com/images/deltaoperation2024/1/1b/86bhfelcre8oai4fw0hsepidiiow6i5.jpg"
     },
     {
-      "id": "df-wiki-052",
+      "id": "df-wiki-054",
       "game": "三角洲行动",
       "name": "DM_20260319164038_001.jpg",
       "zhName": "DM 20260319164038 001",
@@ -856,7 +888,7 @@
       "imageUrl": "https://patchwiki.biligame.com/images/deltaoperation2024/5/59/65mwl1wxsfoc2m8t1ong5723wph4hkk.jpg"
     },
     {
-      "id": "df-wiki-053",
+      "id": "df-wiki-055",
       "game": "三角洲行动",
       "name": "DM_20260319164227_001.jpg",
       "zhName": "DM 20260319164227 001",
@@ -872,7 +904,7 @@
       "imageUrl": "https://patchwiki.biligame.com/images/deltaoperation2024/3/31/hcfe4bnvubd3m2ly851o5t7hrn36q3w.jpg"
     },
     {
-      "id": "df-wiki-054",
+      "id": "df-wiki-056",
       "game": "三角洲行动",
       "name": "DM_20260319222521_001.png",
       "zhName": "DM 20260319222521 001",
@@ -888,7 +920,7 @@
       "imageUrl": "https://patchwiki.biligame.com/images/deltaoperation2024/5/5d/gkhr3acyc7m0ee48v8iatkfz3mjt8uw.png"
     },
     {
-      "id": "df-wiki-055",
+      "id": "df-wiki-057",
       "game": "三角洲行动",
       "name": "DM_20260811164144_001.jpg",
       "zhName": "DM 20260811164144 001",
@@ -904,7 +936,7 @@
       "imageUrl": "https://patchwiki.biligame.com/images/deltaoperation2024/d/d5/kzcc2mkzapumcy2ga3bn7cd8a5mz1rb.jpg"
     },
     {
-      "id": "df-wiki-056",
+      "id": "df-wiki-058",
       "game": "三角洲行动",
       "name": "DM_20260811164144_002.jpg",
       "zhName": "DM 20260811164144 002",
@@ -920,7 +952,7 @@
       "imageUrl": "https://patchwiki.biligame.com/images/deltaoperation2024/5/50/ivb5rvyqzfnuq000xhmsmacnlgmcihv.jpg"
     },
     {
-      "id": "df-wiki-057",
+      "id": "df-wiki-059",
       "game": "三角洲行动",
       "name": "DM_20260811164144_003.jpg",
       "zhName": "DM 20260811164144 003",
@@ -936,7 +968,7 @@
       "imageUrl": "https://patchwiki.biligame.com/images/deltaoperation2024/7/7f/r5a727ttamwnzyvx3v3x2i28vyccyu7.jpg"
     },
     {
-      "id": "df-wiki-058",
+      "id": "df-wiki-060",
       "game": "三角洲行动",
       "name": "Daba_0_0.jpeg",
       "zhName": "Daba 0 0",
@@ -952,7 +984,7 @@
       "imageUrl": "https://patchwiki.biligame.com/images/deltaoperation2024/c/c1/rvv0rsio5fpbl8refiguynh8l8y3fpd.jpg"
     },
     {
-      "id": "df-wiki-059",
+      "id": "df-wiki-061",
       "game": "三角洲行动",
       "name": "Daba_0_0.png",
       "zhName": "Daba 0 0",
@@ -968,7 +1000,7 @@
       "imageUrl": "https://patchwiki.biligame.com/images/deltaoperation2024/2/28/rvv0rsio5fpbl8refiguynh8l8y3fpd.png"
     },
     {
-      "id": "df-wiki-060",
+      "id": "df-wiki-062",
       "game": "三角洲行动",
       "name": "Daba_0_1.jpeg",
       "zhName": "Daba 0 1",
@@ -984,7 +1016,7 @@
       "imageUrl": "https://patchwiki.biligame.com/images/deltaoperation2024/b/bb/kiqeco0rl6k3202cxxll7laxty28vlo.jpg"
     },
     {
-      "id": "df-wiki-061",
+      "id": "df-wiki-063",
       "game": "三角洲行动",
       "name": "Daba_0_2.jpeg",
       "zhName": "Daba 0 2",
@@ -1000,7 +1032,7 @@
       "imageUrl": "https://patchwiki.biligame.com/images/deltaoperation2024/8/82/pogk0nrgv16j2a7z6gif2oafxuf7wq0.jpg"
     },
     {
-      "id": "df-wiki-062",
+      "id": "df-wiki-064",
       "game": "三角洲行动",
       "name": "Daba_0_3.jpeg",
       "zhName": "Daba 0 3",
@@ -1016,7 +1048,7 @@
       "imageUrl": "https://patchwiki.biligame.com/images/deltaoperation2024/5/56/edtalmi6kr61d8ccfk63mm0yeb5ei10.jpg"
     },
     {
-      "id": "df-wiki-063",
+      "id": "df-wiki-065",
       "game": "三角洲行动",
       "name": "Defense_icon.png",
       "zhName": "Defense icon",
@@ -1032,7 +1064,7 @@
       "imageUrl": "https://patchwiki.biligame.com/images/deltaoperation2024/d/de/3qwq3wv8v9j5o02gmt2di2k8mbu966z.png"
     },
     {
-      "id": "df-wiki-064",
+      "id": "df-wiki-066",
       "game": "三角洲行动",
       "name": "Dfqqs2.png",
       "zhName": "Dfqqs2",
@@ -1048,7 +1080,7 @@
       "imageUrl": "https://patchwiki.biligame.com/images/deltaoperation2024/3/34/0cpdghu85ffc2y77acxrzu0y9f72ogj.png"
     },
     {
-      "id": "df-wiki-065",
+      "id": "df-wiki-067",
       "game": "三角洲行动",
       "name": "Dwolf.png",
       "zhName": "Dwolf",
@@ -1064,7 +1096,7 @@
       "imageUrl": "https://patchwiki.biligame.com/images/deltaoperation2024/4/43/6ez406j0ipbm0mxrz3bk6a9d82x22sx.png"
     },
     {
-      "id": "df-wiki-066",
+      "id": "df-wiki-068",
       "game": "三角洲行动",
       "name": "Dwolf_.png",
       "zhName": "Dwolf ",
@@ -1080,7 +1112,7 @@
       "imageUrl": "https://patchwiki.biligame.com/images/deltaoperation2024/b/b6/6ez406j0ipbm0mxrz3bk6a9d82x22sx.png"
     },
     {
-      "id": "df-wiki-067",
+      "id": "df-wiki-069",
       "game": "三角洲行动",
       "name": "D点进攻方载具进攻路线.png",
       "zhName": "D点进攻方载具进攻路线",
@@ -1096,7 +1128,7 @@
       "imageUrl": "https://patchwiki.biligame.com/images/deltaoperation2024/9/9d/lhqzl8kmhblcyrwzpvuvj7c9ds1g8k5.png"
     },
     {
-      "id": "df-wiki-068",
+      "id": "df-wiki-070",
       "game": "三角洲行动",
       "name": "GTQ35_WeChat_armor_5498d1c62a9d.jpg",
       "zhName": "GTQ35 WeChat armor 5498d1c62a9d",
@@ -1112,7 +1144,7 @@
       "imageUrl": "https://patchwiki.biligame.com/images/deltaoperation2024/9/99/9vqwetsaa5aoswj6i3mdenri9ocstwd.jpg"
     },
     {
-      "id": "df-wiki-069",
+      "id": "df-wiki-071",
       "game": "三角洲行动",
       "name": "GTQ35_WeChat_driving_9be399c08294.jpg",
       "zhName": "GTQ35 WeChat driving 9be399c08294",
@@ -1128,7 +1160,7 @@
       "imageUrl": "https://patchwiki.biligame.com/images/deltaoperation2024/f/f4/i7jm8s5h5p35iidiobyyx7z98ds3evo.jpg"
     },
     {
-      "id": "df-wiki-070",
+      "id": "df-wiki-072",
       "game": "三角洲行动",
       "name": "Group_262.png",
       "zhName": "Group 262",
@@ -1144,7 +1176,7 @@
       "imageUrl": "https://patchwiki.biligame.com/images/deltaoperation2024/5/53/9r2x27aoeozlbxf0mszn9mhwp0kxt2f.png"
     },
     {
-      "id": "df-wiki-071",
+      "id": "df-wiki-073",
       "game": "三角洲行动",
       "name": "Hackclaw.png",
       "zhName": "Hackclaw",
@@ -1160,7 +1192,7 @@
       "imageUrl": "https://patchwiki.biligame.com/images/deltaoperation2024/0/0f/cah7qpj2x7vj4o8c3gdndpy2a9c88kx.png"
     },
     {
-      "id": "df-wiki-072",
+      "id": "df-wiki-074",
       "game": "三角洲行动",
       "name": "Luna.png",
       "zhName": "Luna",
@@ -1176,7 +1208,7 @@
       "imageUrl": "https://patchwiki.biligame.com/images/deltaoperation2024/1/13/1mgtwqs7ldqo0bc36qoyflhuzqyunsa.png"
     },
     {
-      "id": "df-wiki-073",
+      "id": "df-wiki-075",
       "game": "三角洲行动",
       "name": "M4AI突击步枪.png",
       "zhName": "M4AI突击步枪",
@@ -1192,7 +1224,7 @@
       "imageUrl": "https://patchwiki.biligame.com/images/deltaoperation2024/2/22/1ox7l5p5kivo4xtw5h5ba67iq8nz79l.png"
     },
     {
-      "id": "df-wiki-074",
+      "id": "df-wiki-076",
       "game": "三角洲行动",
       "name": "MapGuide_duangui_a-beacon_a64e308b58e3.jpg",
       "zhName": "MapGuide duangui a-beacon a64e308b58e3",
@@ -1208,7 +1240,7 @@
       "imageUrl": "https://patchwiki.biligame.com/images/deltaoperation2024/5/53/jfcit904zz9bewi43htreik61rmqg1u.jpg"
     },
     {
-      "id": "df-wiki-075",
+      "id": "df-wiki-077",
       "game": "三角洲行动",
       "name": "MapGuide_duangui_a-deploy-202508_a5059444d899.jpg",
       "zhName": "MapGuide duangui a-deploy-202508 a5059444d899",
@@ -1224,7 +1256,7 @@
       "imageUrl": "https://patchwiki.biligame.com/images/deltaoperation2024/6/6f/j9y72v13rgukz8v3iblz9hg25sykg3i.jpg"
     },
     {
-      "id": "df-wiki-076",
+      "id": "df-wiki-078",
       "game": "三角洲行动",
       "name": "MapGuide_duangui_a-map_eb33d9de2960.jpg",
       "zhName": "MapGuide duangui a-map eb33d9de2960",
@@ -1240,7 +1272,7 @@
       "imageUrl": "https://patchwiki.biligame.com/images/deltaoperation2024/a/a3/rh2o1gt76dvn6lycqz54c8rrhz0tggm.jpg"
     },
     {
-      "id": "df-wiki-077",
+      "id": "df-wiki-079",
       "game": "三角洲行动",
       "name": "MapGuide_duangui_a-road-deadzone_06762f1a20a4.jpg",
       "zhName": "MapGuide duangui a-road-deadzone 06762f1a20a4",
@@ -1256,7 +1288,7 @@
       "imageUrl": "https://patchwiki.biligame.com/images/deltaoperation2024/4/48/0r67na6hw81lc9s5js1wt43ajhd04sq.jpg"
     },
     {
-      "id": "df-wiki-078",
+      "id": "df-wiki-080",
       "game": "三角洲行动",
       "name": "MapGuide_duangui_a-tank-hill_352327f4a2ba.jpg",
       "zhName": "MapGuide duangui a-tank-hill 352327f4a2ba",
@@ -1272,7 +1304,7 @@
       "imageUrl": "https://patchwiki.biligame.com/images/deltaoperation2024/8/85/67gbbfvnvzaln3thhdr4l13duvwea23.jpg"
     },
     {
-      "id": "df-wiki-079",
+      "id": "df-wiki-081",
       "game": "三角洲行动",
       "name": "MapGuide_duangui_a-tower-view_3a88380c6ce7.jpg",
       "zhName": "MapGuide duangui a-tower-view 3a88380c6ce7",
@@ -1288,7 +1320,7 @@
       "imageUrl": "https://patchwiki.biligame.com/images/deltaoperation2024/9/9a/6u50j8mz41ey4bte9ntkrff5adtfzvy.jpg"
     },
     {
-      "id": "df-wiki-080",
+      "id": "df-wiki-082",
       "game": "三角洲行动",
       "name": "MapGuide_duangui_b-bridge-blindspot_1f30fcca628a.jpg",
       "zhName": "MapGuide duangui b-bridge-blindspot 1f30fcca628a",
@@ -1304,7 +1336,7 @@
       "imageUrl": "https://patchwiki.biligame.com/images/deltaoperation2024/6/65/3n5z2bljdg1r7m8aezhrgb1gdnlq4n6.jpg"
     },
     {
-      "id": "df-wiki-081",
+      "id": "df-wiki-083",
       "game": "三角洲行动",
       "name": "MapGuide_duangui_b-highlands-diagram_24fab4c9ae7c.jpg",
       "zhName": "MapGuide duangui b-highlands-diagram 24fab4c9ae7c",
@@ -1320,7 +1352,7 @@
       "imageUrl": "https://patchwiki.biligame.com/images/deltaoperation2024/9/98/4bi74kyb48qay3azz1phdpesbbsyp38.jpg"
     },
     {
-      "id": "df-wiki-082",
+      "id": "df-wiki-084",
       "game": "三角洲行动",
       "name": "MapGuide_duangui_b-map-atk_b079e8a5ca46.jpg",
       "zhName": "MapGuide duangui b-map-atk b079e8a5ca46",
@@ -1336,7 +1368,7 @@
       "imageUrl": "https://patchwiki.biligame.com/images/deltaoperation2024/5/51/km48ydarq06htossogd9b0z3q01wwky.jpg"
     },
     {
-      "id": "df-wiki-083",
+      "id": "df-wiki-085",
       "game": "三角洲行动",
       "name": "MapGuide_duangui_b-map-def_13a4f5b928a7.jpg",
       "zhName": "MapGuide duangui b-map-def 13a4f5b928a7",
@@ -1352,7 +1384,7 @@
       "imageUrl": "https://patchwiki.biligame.com/images/deltaoperation2024/6/61/2alwopokovxe2ldde2qmyinq7xlfwjt.jpg"
     },
     {
-      "id": "df-wiki-084",
+      "id": "df-wiki-086",
       "game": "三角洲行动",
       "name": "MapGuide_duangui_b-tank-bridge_d4b6108f4c1f.jpg",
       "zhName": "MapGuide duangui b-tank-bridge d4b6108f4c1f",
@@ -1368,7 +1400,7 @@
       "imageUrl": "https://patchwiki.biligame.com/images/deltaoperation2024/5/56/ouhrhl6idw3f1oqnqck8npq1h8gbsam.jpg"
     },
     {
-      "id": "df-wiki-085",
+      "id": "df-wiki-087",
       "game": "三角洲行动",
       "name": "MapGuide_duangui_c-map_07e1c3d2bb34.jpg",
       "zhName": "MapGuide duangui c-map 07e1c3d2bb34",
@@ -1384,7 +1416,7 @@
       "imageUrl": "https://patchwiki.biligame.com/images/deltaoperation2024/9/97/0x57uzgg1xhivhtpc8et5cwdtqqiumx.jpg"
     },
     {
-      "id": "df-wiki-086",
+      "id": "df-wiki-088",
       "game": "三角洲行动",
       "name": "MapGuide_duangui_c2-fsv-ramp_a30c1d68f3bb.jpg",
       "zhName": "MapGuide duangui c2-fsv-ramp a30c1d68f3bb",
@@ -1400,7 +1432,7 @@
       "imageUrl": "https://patchwiki.biligame.com/images/deltaoperation2024/1/1e/j1nac1mk1z9r1xizjm6wd70wzjaukvm.jpg"
     },
     {
-      "id": "df-wiki-087",
+      "id": "df-wiki-089",
       "game": "三角洲行动",
       "name": "MapGuide_duangui_c2-furnace-jump_ecf5cc989ecd.jpg",
       "zhName": "MapGuide duangui c2-furnace-jump ecf5cc989ecd",
@@ -1416,7 +1448,7 @@
       "imageUrl": "https://patchwiki.biligame.com/images/deltaoperation2024/3/3b/rogqwtv01lvi799nwabezt2wb82qqgb.jpg"
     },
     {
-      "id": "df-wiki-088",
+      "id": "df-wiki-090",
       "game": "三角洲行动",
       "name": "MapGuide_duangui_c2-lighttank-2f_899db634999d.jpg",
       "zhName": "MapGuide duangui c2-lighttank-2f 899db634999d",
@@ -1432,7 +1464,7 @@
       "imageUrl": "https://patchwiki.biligame.com/images/deltaoperation2024/7/73/g2pbg6fmua75tf26t6ebr6sdwxe3zo2.jpg"
     },
     {
-      "id": "df-wiki-089",
+      "id": "df-wiki-091",
       "game": "三角洲行动",
       "name": "MapGuide_duangui_c2-slope-hackclaw_993d415da218.jpg",
       "zhName": "MapGuide duangui c2-slope-hackclaw 993d415da218",
@@ -1448,7 +1480,7 @@
       "imageUrl": "https://patchwiki.biligame.com/images/deltaoperation2024/1/11/hweh2c9qzsfz29tb86hdd2zllbe4orz.jpg"
     },
     {
-      "id": "df-wiki-090",
+      "id": "df-wiki-092",
       "game": "三角洲行动",
       "name": "MapGuide_duangui_d-lighttank-cover_e48d41ddd4e6.jpg",
       "zhName": "MapGuide duangui d-lighttank-cover e48d41ddd4e6",
@@ -1464,7 +1496,7 @@
       "imageUrl": "https://patchwiki.biligame.com/images/deltaoperation2024/1/17/qp3tt1f8vsgb3e9jme0ijcbq9ooy502.jpg"
     },
     {
-      "id": "df-wiki-091",
+      "id": "df-wiki-093",
       "game": "三角洲行动",
       "name": "MapGuide_duangui_d-map-triangle_c86f3a319ef0.jpg",
       "zhName": "MapGuide duangui d-map-triangle c86f3a319ef0",
@@ -1480,7 +1512,7 @@
       "imageUrl": "https://patchwiki.biligame.com/images/deltaoperation2024/3/3d/nev85csendayrncfhywixam2zzl5ggh.jpg"
     },
     {
-      "id": "df-wiki-092",
+      "id": "df-wiki-094",
       "game": "三角洲行动",
       "name": "MapGuide_duangui_d1-tunnel_2c5a5626b531.jpg",
       "zhName": "MapGuide duangui d1-tunnel 2c5a5626b531",
@@ -1496,7 +1528,7 @@
       "imageUrl": "https://patchwiki.biligame.com/images/deltaoperation2024/f/f0/56igknxn9dahgdb7zoy3b3pmp9op2uq.jpg"
     },
     {
-      "id": "df-wiki-093",
+      "id": "df-wiki-095",
       "game": "三角洲行动",
       "name": "MapGuide_duangui_d2-railyard_4621915f3d17.jpg",
       "zhName": "MapGuide duangui d2-railyard 4621915f3d17",
@@ -1512,7 +1544,7 @@
       "imageUrl": "https://patchwiki.biligame.com/images/deltaoperation2024/0/03/86wyi9y81yrjjhnpmsuekd29c25mr58.jpg"
     },
     {
-      "id": "df-wiki-094",
+      "id": "df-wiki-096",
       "game": "三角洲行动",
       "name": "MapGuide_duangui_fort-a-atk-gun-1_607e5fb3e6bb.jpg",
       "zhName": "MapGuide duangui fort-a-atk-gun-1 607e5fb3e6bb",
@@ -1526,38 +1558,6 @@
       "isNew": true,
       "hash": "",
       "imageUrl": "https://patchwiki.biligame.com/images/deltaoperation2024/e/e4/b9rwplhy3owyrh01svdlotccf170t54.jpg"
-    },
-    {
-      "id": "df-wiki-095",
-      "game": "三角洲行动",
-      "name": "MapGuide_duangui_fort-a-atk-gun-2_6791a7c090bf.jpg",
-      "zhName": "MapGuide duangui fort-a-atk-gun-2 6791a7c090bf",
-      "category": "武器涂装",
-      "resolution": 512,
-      "channel": "UI Sprite",
-      "format": "JPG (BWIKI CDN)",
-      "pak": "wiki.biligame.com",
-      "path": "/DeltaForce/BWIKI/MapGuide_duangui_fort-a-atk-gun-2_6791a7c090bf.jpg",
-      "build": "2026-11-26",
-      "isNew": true,
-      "hash": "",
-      "imageUrl": "https://patchwiki.biligame.com/images/deltaoperation2024/3/3a/c3j0s1syiveo2m2vtg894d1fjoqzv65.jpg"
-    },
-    {
-      "id": "df-wiki-096",
-      "game": "三角洲行动",
-      "name": "MapGuide_duangui_fort-a-def-bunker-1_a531aeff6bbf.jpg",
-      "zhName": "MapGuide duangui fort-a-def-bunker-1 a531aeff6bbf",
-      "category": "战场地图",
-      "resolution": 512,
-      "channel": "UI Sprite",
-      "format": "JPG (BWIKI CDN)",
-      "pak": "wiki.biligame.com",
-      "path": "/DeltaForce/BWIKI/MapGuide_duangui_fort-a-def-bunker-1_a531aeff6bbf.jpg",
-      "build": "2026-11-26",
-      "isNew": true,
-      "hash": "",
-      "imageUrl": "https://patchwiki.biligame.com/images/deltaoperation2024/2/25/jaoa0e4rvj4pjomqdd6e3vfa8yqq9qt.jpg"
     },
     {
       "id": "val-89be9866",
